@@ -62,7 +62,7 @@ Mira por encima `cargar_canciones.py`. No hace falta que entiendas aún el códi
 2. En `-p 5433:5432`, ¿cuál es el puerto de tu ordenador y cuál el del contenedor?
 3. ¿Por qué no conviene meter PostgreSQL y `cargar_canciones.py` en el **mismo** contenedor?
 
-**Punto de control 1:** tienes la carpeta `~/proyectos/master/musica-streaming` abierta en VS Code y las tres imágenes descargadas (`docker images`).
+**Punto de control 1:** tienes la carpeta `~/proyectos/master/musica-streaming` abierta en VS Code y las imágenes descargadas (`docker images`).
 
 ---
 

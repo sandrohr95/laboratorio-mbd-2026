@@ -670,10 +670,76 @@ body.overview .slide.active { outline-color: var(--orange); }
     </div>
   </section>
 
+  <!-- 17a · Web y Ubuntu en la red por defecto -->
+  <section class="slide">
+    <div class="content">
+      <div class="eyebrow">Primer ejemplo · guía 3.2</div>
+      <h2>Una web y un <span class="orange">Ubuntu</span></h2>
+      <div class="bar"></div>
+      <div class="grid2">
+        <div class="window">
+          <div class="chrome"><i></i><i></i><i></i><span>terminal 1</span></div>
+<pre><span class="p">$</span> docker run -d --name web nginx:alpine
+<span class="p">$</span> docker run -it --name cliente \
+    ubuntu:24.04 bash
+<span class="p">#</span> apt-get update
+<span class="p">#</span> apt-get install -y curl iputils-ping
+<span class="p">#</span> curl http://web
+<span class="tok-k">Could not resolve host: web</span>
+<span class="p">#</span> curl http://172.17.0.2
+<span class="tok-s">Welcome to nginx!</span>
+<span class="p">#</span> curl http://localhost
+<span class="tok-k">Couldn't connect to server</span></pre>
+        </div>
+        <div class="col">
+          <div class="window">
+            <div class="chrome"><i></i><i></i><i></i><span>terminal 2</span></div>
+<pre><span class="p">$</span> docker inspect web | grep IPAddress
+"IPAddress": "172.17.0.2"</pre>
+          </div>
+          <ul class="list" style="margin-top: 26px">
+            <li>Red por defecto: por <b>IP</b> sí, por <b>nombre</b> no</li>
+            <li><code>localhost</code> es el propio <code>cliente</code></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17b · Web y Ubuntu en una red propia -->
+  <section class="slide">
+    <div class="content">
+      <div class="eyebrow">Primer ejemplo · guía 3.2</div>
+      <h2>Ahora, en una <span class="orange">red propia</span></h2>
+      <div class="bar"></div>
+      <div class="grid2">
+        <div class="window">
+          <div class="chrome"><i></i><i></i><i></i><span>terminal 2</span></div>
+<pre><span class="p">$</span> docker network create red-demo
+<span class="p">$</span> docker network connect red-demo web
+<span class="p">$</span> docker network connect red-demo cliente
+
+<span class="p">$</span> docker rm -f web
+<span class="p">$</span> docker run -d --name web \
+    --network red-demo \
+    <span class="tok-s">-p 8082:80</span> nginx:alpine</pre>
+        </div>
+        <div class="window">
+          <div class="chrome"><i></i><i></i><i></i><span>terminal 1 · dentro de cliente</span></div>
+<pre><span class="p">#</span> curl http://web
+<span class="tok-s">Welcome to nginx!</span>
+<span class="p">#</span> ping -c 2 web
+<span class="tok-s">64 bytes from web.red-demo</span></pre>
+        </div>
+      </div>
+      <p class="note">Red propia = <b>DNS</b>. Desde <code>cliente</code>: <code>web:80</code> (interno). Desde tu navegador: <code>localhost:8082</code> (publicado).</p>
+    </div>
+  </section>
+
   <!-- 17 · Red por defecto frente a red propia -->
   <section class="slide">
     <div class="content">
-      <div class="eyebrow">Compruébalo · guía 3.2 y 3.3</div>
+      <div class="eyebrow">Compruébalo · guía 3.3 y 3.4</div>
       <h2>Red por defecto frente a <span class="orange">red propia</span></h2>
       <div class="bar"></div>
       <div class="grid2">
@@ -705,7 +771,7 @@ body.overview .slide.active { outline-color: var(--orange); }
   <section class="slide">
     <div class="content row">
       <div class="col">
-        <div class="eyebrow">Redes · guía 3.4</div>
+        <div class="eyebrow">Redes · guía 3.5</div>
         <h2>Adminer en la <span class="orange">red</span></h2>
         <div class="bar"></div>
         <ul class="list">
@@ -736,7 +802,7 @@ body.overview .slide.active { outline-color: var(--orange); }
   <!-- 19 · Puertos -->
   <section class="slide">
     <div class="content">
-      <div class="eyebrow">Redes · guía 3.5</div>
+      <div class="eyebrow">Redes · guía 3.6</div>
       <h2>Puerto publicado frente a <span class="orange">interno</span></h2>
       <div class="bar"></div>
       <table class="cmd">
@@ -761,6 +827,7 @@ body.overview .slide.active { outline-color: var(--orange); }
         <div class="practice col">
           <h3>Guía, capítulo 3</h3>
           <ol>
+            <li>Una web y un Ubuntu: por IP, por nombre y publicada</li>
             <li><code>pg_isready</code> en la red por defecto</li>
             <li>Red <code>musica-red</code>: ahora por nombre</li>
             <li>Adminer con el servidor <code>db</code></li>

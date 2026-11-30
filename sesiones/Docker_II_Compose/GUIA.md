@@ -18,7 +18,7 @@ Lo aplicarás al proyecto que te acompañará a partir de ahora: una **plataform
 |---|---|---|
 | 1 | [Punto de partida](guia/01_Punto_de_partida.md) | Repaso de lo que ya sabes de Docker. Por qué una aplicación son varios contenedores. La plataforma de música |
 | 2 | [Volúmenes](guia/02_Volumenes.md) | Por qué se pierden los datos de un contenedor. Volúmenes con nombre frente a *bind mounts*. `docker volume` |
-| 3 | [Redes](guia/03_Redes.md) | Qué es `localhost` dentro de un contenedor. Redes propias y su DNS. Puertos publicados frente a puertos internos. `docker network` |
+| 3 | [Redes](guia/03_Redes.md) | Qué es `localhost` dentro de un contenedor. Un primer ejemplo con una web y un Ubuntu. Redes propias y su DNS. Puertos publicados frente a puertos internos. `docker network` |
 | 4 | [Docker Compose](guia/04_Compose.md) | Describir varios servicios en `compose.yaml`. Variables y `.env`. Ciclo de vida: `up`, `ps`, `logs`, `exec`, `stop`, `down` |
 | 5 | [Práctica final](guia/05_Practica_final.md) | El cargador del catálogo como un servicio más. `depends_on` y `healthcheck`. El proyecto en Git y `comprobar_compose.py` |
 
@@ -59,13 +59,15 @@ Abre **Docker Desktop** y descarga ya las imágenes que vas a usar, para no espe
 $ docker pull postgres:17-alpine
 $ docker pull adminer:5.4.1
 $ docker pull python:3.13-slim
+$ docker pull nginx:alpine
+$ docker pull ubuntu:24.04
 ```
 
 ## Convenciones
 
 - Los comandos que empiezan por `$` son para **bash/zsh** (macOS, Linux y WSL), y los que empiezan por `>`, para **PowerShell** (Windows). No copies el `$` ni el `>`. Cuando un comando es igual en los dos, solo aparece con `$`.
 - Los comandos largos se parten en varias líneas: en bash/zsh cada línea termina en `\`, y en PowerShell, en `` ` `` (acento grave). También puedes escribirlos en una sola línea.
-- En los ejemplos, `streaming=#` es la consola de PostgreSQL, **dentro** de un contenedor.
+- En los ejemplos, `streaming=#` es la consola de PostgreSQL, **dentro** de un contenedor, y los comandos que empiezan por `#` se escriben en la terminal de un contenedor de Ubuntu (`root@...:/#`).
 - Al final de cada capítulo hay preguntas de repaso o retos, y enlaces a la documentación oficial.
 
 ## Problemas frecuentes

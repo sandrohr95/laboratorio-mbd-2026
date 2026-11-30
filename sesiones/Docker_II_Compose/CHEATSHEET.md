@@ -29,6 +29,7 @@
 | Borrar una red | `docker network rm musica-red` |
 
 - Dentro de un contenedor, **`localhost` es el propio contenedor**.
+- Para probar desde dentro: `docker run -it --network musica-red ubuntu:24.04 bash`, `apt-get update && apt-get install -y curl iputils-ping`, y `curl http://web` o `ping web`.
 - En una red propia (y en Compose), los contenedores se llaman **por su nombre**.
 
 | Quién se conecta | Dirección | Puerto |
