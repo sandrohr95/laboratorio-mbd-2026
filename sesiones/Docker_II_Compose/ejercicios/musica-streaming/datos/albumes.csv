@@ -1,0 +1,883 @@
+id,artista_id,titulo,anio
+1,1,Sueños en blanco,2026
+2,1,Domingo,2014
+3,1,Horas sin prisa,2004
+4,2,Estrellas de verano,1996
+5,2,Despacito no,2015
+6,3,Terraza,2002
+7,4,Estrellas en Málaga,2014
+8,4,Último tren,2018
+9,5,Canciones que vuelven,2013
+10,5,Ventanas en Málaga,2017
+11,5,Medianoche,2012
+12,6,Brillo,2002
+13,6,Ciudades en la orilla,2025
+14,7,Promesas que vuelven,2006
+15,7,Domingos que vuelven,2002
+16,8,Calles de septiembre,2013
+17,8,Estrellas de papel,2002
+18,9,Calles de lluvia,1997
+19,9,Despacito no,2005
+20,10,Noches de septiembre,2010
+21,11,Luces del norte,1995
+22,12,Canciones en la orilla,2005
+23,13,Calles de humo,2017
+24,13,Luces de verano,2004
+25,14,Modo avión,2019
+26,14,Sueños en la orilla,2004
+27,15,Brillo,2024
+28,15,Fuegos en blanco,1995
+29,15,Canciones en blanco,2011
+30,16,Huellas de neón,2000
+31,16,Ahora,1996
+32,17,Promesas de otoño,1996
+33,17,Luces de verano,2003
+34,17,Ruido blanco,2008
+35,18,Luces de verano,2018
+36,19,Noches en la orilla,2020
+37,20,Medianoche,2006
+38,20,Sueños de verano,1996
+39,21,Terraza,2000
+40,21,Cicatriz,2011
+41,22,Eco,2016
+42,23,Luces en blanco,2012
+43,23,Canciones en blanco,2020
+44,23,Domingos del norte,2002
+45,24,Ciudades de neón,2014
+46,24,Hielo,2018
+47,25,Horas de humo,2015
+48,26,Hielo,2009
+49,26,Olas sin nombre,2016
+50,26,Olas de otoño,2021
+51,27,Despacito no,2026
+52,28,Noches de lluvia,2025
+53,29,Domingo,2015
+54,30,Ventanas a medias,2015
+55,30,Ventanas de otoño,2007
+56,31,Ciudades que vuelven,2021
+57,31,Sin cobertura,1996
+58,32,Carreteras de otoño,2000
+59,33,Olas sin nombre,2004
+60,33,Fuegos de septiembre,2010
+61,33,Luces en Málaga,2001
+62,34,Horas de cristal,1995
+63,34,Olas al amanecer,2026
+64,35,Terraza,2010
+65,35,Horas de verano,2018
+66,36,Ciudades de neón,2024
+67,36,Olas en blanco,2008
+68,36,Estrellas de cristal,2016
+69,37,Cicatriz,2004
+70,37,Fuegos de humo,2008
+71,38,Ruido blanco,2010
+72,38,Brillo,2001
+73,38,Domingo,2025
+74,39,Ventanas del norte,2000
+75,39,Luces de otoño,2000
+76,39,Cicatriz,2021
+77,39,Luces de humo,2011
+78,40,Olas que vuelven,2009
+79,40,Laberinto,2000
+80,40,Modo avión,1998
+81,41,Horas en Málaga,2019
+82,41,Brillo,1996
+83,41,Sueños en la orilla,2000
+84,41,Estrellas en blanco,2017
+85,42,Estrellas de otoño,2019
+86,42,Domingo,2014
+87,43,Olas al amanecer,2000
+88,44,Satélite,2018
+89,44,Noches de verano,2003
+90,44,Ventanas a medias,2011
+91,45,Olas en la orilla,2010
+92,46,Promesas del norte,2016
+93,46,Kilómetro cero,2000
+94,47,Fuegos sin prisa,2012
+95,47,Domingo,2007
+96,48,Luces en Málaga,2001
+97,48,Huellas en Málaga,2002
+98,49,Eco,2006
+99,49,Cicatriz,1996
+100,50,Huellas al amanecer,2017
+101,50,Calles en Málaga,2003
+102,51,Brillo,2002
+103,52,Horas del norte,2005
+104,52,Huellas de verano,2006
+105,53,Noches sin prisa,1995
+106,53,Calles sin dormir,2011
+107,54,Hielo,2023
+108,55,Fiebre,2003
+109,55,Sueños sin prisa,2008
+110,55,Último tren,2020
+111,56,Olas en Málaga,2002
+112,56,Promesas de cristal,2000
+113,57,Medianoche,2019
+114,57,Eco,2009
+115,58,Volver,2014
+116,58,Cicatriz,2010
+117,58,Ventanas de verano,1999
+118,59,Sueños sin prisa,1999
+119,60,Laberinto,2017
+120,60,Medianoche,2007
+121,61,Satélite,2007
+122,61,Luces del norte,2001
+123,61,Canciones en blanco,2012
+124,61,Medianoche,2002
+125,62,Ciudades que vuelven,2009
+126,62,Ciudades en la orilla,2007
+127,62,Canciones de neón,2023
+128,63,Calles sin nombre,2008
+129,63,Estrellas en blanco,2005
+130,63,Despacito no,2025
+131,64,Carreteras de verano,2009
+132,64,Canciones sin dormir,2022
+133,65,Fuegos de otoño,2026
+134,65,Huellas que vuelven,1995
+135,65,Marea alta,2004
+136,65,Fuegos en blanco,2014
+137,66,Satélite,2006
+138,66,Eco,2005
+139,66,Marea alta,2022
+140,66,Fuegos sin nombre,1997
+141,67,Sin cobertura,2023
+142,67,Kilómetro cero,2014
+143,67,Domingo,2018
+144,67,Cicatriz,2011
+145,68,Domingo,2009
+146,68,Terraza,2024
+147,68,Fuegos sin dormir,2007
+148,69,Domingos sin prisa,2010
+149,69,Domingos de papel,1997
+150,69,Luces de otoño,2026
+151,70,Huellas a medias,2002
+152,70,Modo avión,2004
+153,71,Horas en la orilla,1999
+154,72,Fiebre,2018
+155,72,Ventanas de cristal,2014
+156,73,Horas sin nombre,1997
+157,73,Noches de cristal,2020
+158,73,Promesas a medias,2020
+159,73,Horas sin dormir,2010
+160,74,Carreteras de papel,2006
+161,74,Ahora,2025
+162,74,Ventanas al amanecer,2021
+163,74,Horas en blanco,2011
+164,75,Promesas de lluvia,2008
+165,76,Estrellas de verano,2005
+166,76,Huellas a medias,2015
+167,77,Carreteras en Málaga,2009
+168,78,Horas al amanecer,2024
+169,78,Huellas en blanco,2007
+170,78,Olas en blanco,2016
+171,78,Huellas que vuelven,2008
+172,79,Canciones de papel,2023
+173,79,Satélite,2026
+174,80,Huellas en Málaga,2010
+175,80,Medianoche,2023
+176,80,Calles al amanecer,2013
+177,80,Domingos al amanecer,2026
+178,81,Volver,1998
+179,82,Eco,2008
+180,83,Laberinto,2020
+181,83,Terraza,2012
+182,84,Calles del norte,2010
+183,84,Calles sin nombre,2009
+184,84,Luces sin nombre,1999
+185,84,Canciones sin dormir,2026
+186,85,Huellas sin dormir,2017
+187,86,Domingo,2016
+188,86,Kilómetro cero,2022
+189,87,Canciones de otoño,2018
+190,87,Despacito no,1998
+191,88,Luces de septiembre,1995
+192,88,Fiebre,2009
+193,89,Luces sin prisa,2000
+194,89,Promesas de lluvia,2000
+195,89,Noches de septiembre,2013
+196,89,Horas que vuelven,2016
+197,90,Fiebre,2003
+198,91,Sueños de septiembre,2025
+199,92,Olas de verano,2025
+200,92,Olas a medias,2008
+201,93,Ahora,1999
+202,93,Ciudades al amanecer,1995
+203,93,Sueños de otoño,2002
+204,94,Ahora,2022
+205,94,Canciones en Málaga,1998
+206,94,Canciones en la orilla,2010
+207,94,Noches al amanecer,1999
+208,95,Estrellas al amanecer,2019
+209,95,Calles al amanecer,2015
+210,96,Fuegos del norte,1997
+211,96,Cicatriz,2014
+212,97,Promesas sin nombre,2009
+213,97,Olas a medias,2001
+214,97,Carreteras de verano,1999
+215,98,Ciudades en Málaga,2009
+216,98,Domingos sin nombre,1999
+217,98,Ciudades de neón,2024
+218,99,Olas de humo,2026
+219,100,Horas que vuelven,2003
+220,100,Carreteras sin nombre,2012
+221,100,Canciones sin nombre,2015
+222,101,Horas a medias,2000
+223,101,Fuegos de otoño,2022
+224,101,Sueños de humo,2001
+225,102,Ruido blanco,2011
+226,102,Ventanas sin prisa,2023
+227,103,Huellas de humo,2008
+228,103,Horas de otoño,2026
+229,104,Sueños de papel,2018
+230,104,Promesas del norte,2017
+231,104,Horas sin nombre,2001
+232,105,Satélite,2023
+233,105,Último tren,2002
+234,105,Canciones en Málaga,2014
+235,105,Carreteras en blanco,1997
+236,106,Olas de verano,2009
+237,106,Fuegos al amanecer,1995
+238,106,Canciones sin dormir,2019
+239,106,Domingo,2011
+240,107,Horas de neón,1997
+241,107,Olas en la orilla,2008
+242,107,Ciudades del norte,2021
+243,108,Estrellas en Málaga,2000
+244,108,Promesas en Málaga,2001
+245,109,Carreteras de cristal,2026
+246,109,Calles que vuelven,2021
+247,110,Carreteras de lluvia,2011
+248,110,Domingos sin nombre,2020
+249,111,Medianoche,2013
+250,111,Domingos de humo,2015
+251,111,Ciudades de lluvia,1998
+252,112,Hielo,2013
+253,112,Huellas sin dormir,2026
+254,113,Ciudades que vuelven,2023
+255,113,Fuegos sin nombre,2009
+256,114,Ahora,2025
+257,114,Fuegos a medias,2000
+258,114,Calles sin prisa,2000
+259,115,Fuegos en la orilla,2025
+260,116,Estrellas en la orilla,2017
+261,117,Ciudades de otoño,2000
+262,117,Domingos que vuelven,2024
+263,117,Fuegos de otoño,2020
+264,117,Modo avión,2007
+265,118,Noches sin nombre,2024
+266,119,Calles a medias,2001
+267,120,Luces en Málaga,2005
+268,120,Domingos a medias,2026
+269,121,Canciones de verano,2019
+270,121,Domingos al amanecer,2019
+271,122,Sin cobertura,2001
+272,123,Fiebre,2000
+273,123,Olas sin dormir,2012
+274,123,Promesas de cristal,2005
+275,124,Domingos de otoño,2024
+276,125,Canciones en Málaga,2019
+277,125,Horas de otoño,2009
+278,125,Calles en Málaga,2006
+279,126,Eco,2017
+280,126,Luces de verano,2005
+281,126,Volver,2003
+282,126,Estrellas sin nombre,1997
+283,127,Luces al amanecer,2014
+284,127,Sin cobertura,2022
+285,127,Sueños de neón,2009
+286,127,Sueños de humo,1998
+287,128,Olas de lluvia,1999
+288,128,Canciones de otoño,2006
+289,129,Eco,2001
+290,129,Medianoche,2003
+291,129,Terraza,1995
+292,130,Ventanas del norte,2004
+293,130,Noches en blanco,2025
+294,131,Luces sin prisa,2015
+295,132,Laberinto,2022
+296,132,Hielo,2022
+297,133,Canciones de verano,2025
+298,133,Sin cobertura,2021
+299,134,Marea alta,2023
+300,134,Domingo,2015
+301,134,Luces de cristal,2005
+302,134,Huellas al amanecer,1997
+303,135,Estrellas al amanecer,2015
+304,135,Ventanas de lluvia,2008
+305,136,Sueños de verano,2000
+306,136,Despacito no,2013
+307,137,Canciones de septiembre,2020
+308,137,Huellas en blanco,2002
+309,137,Huellas de otoño,2002
+310,137,Horas que vuelven,2010
+311,138,Despacito no,2003
+312,138,Estrellas en blanco,2012
+313,138,Fuegos en blanco,2021
+314,139,Horas en la orilla,1996
+315,139,Ciudades al amanecer,2024
+316,140,Hielo,1999
+317,140,Huellas de verano,2012
+318,140,Carreteras al amanecer,2012
+319,141,Fuegos en Málaga,1995
+320,141,Estrellas de lluvia,2000
+321,142,Carreteras de neón,2008
+322,142,Calles de humo,2017
+323,142,Ciudades sin nombre,2017
+324,142,Promesas a medias,2003
+325,143,Terraza,2013
+326,143,Calles de verano,2005
+327,144,Domingos en la orilla,2004
+328,144,Promesas al amanecer,2019
+329,144,Calles de septiembre,2014
+330,144,Satélite,2015
+331,145,Sin cobertura,2002
+332,145,Ruido blanco,2018
+333,146,Ciudades que vuelven,2004
+334,146,Laberinto,2007
+335,147,Cicatriz,2002
+336,147,Volver,2018
+337,147,Huellas que vuelven,2000
+338,148,Sueños de verano,2013
+339,148,Kilómetro cero,2016
+340,148,Carreteras a medias,2021
+341,149,Estrellas a medias,2009
+342,149,Fuegos de verano,2000
+343,149,Luces sin dormir,2010
+344,150,Ventanas de verano,2017
+345,150,Huellas de otoño,2014
+346,151,Luces de cristal,2004
+347,151,Domingos sin dormir,2018
+348,152,Noches sin dormir,2013
+349,152,Cicatriz,2008
+350,153,Sueños sin dormir,2022
+351,153,Brillo,2020
+352,153,Fiebre,2004
+353,154,Promesas que vuelven,1999
+354,155,Domingos de papel,2024
+355,155,Calles de papel,1995
+356,155,Ciudades sin prisa,2006
+357,156,Ciudades a medias,2007
+358,156,Cicatriz,2000
+359,156,Marea alta,2001
+360,157,Olas de verano,2002
+361,157,Ciudades de humo,2026
+362,158,Ciudades de humo,1999
+363,158,Cicatriz,2010
+364,159,Estrellas que vuelven,2013
+365,159,Ahora,2024
+366,159,Calles que vuelven,2000
+367,159,Noches sin prisa,1995
+368,160,Huellas al amanecer,2006
+369,161,Modo avión,2007
+370,161,Huellas a medias,2012
+371,162,Promesas de papel,2009
+372,162,Sueños que vuelven,2005
+373,163,Despacito no,2022
+374,163,Olas sin nombre,1997
+375,164,Calles de neón,2021
+376,164,Ahora,2023
+377,164,Terraza,2002
+378,165,Horas de papel,2009
+379,165,Domingos de otoño,2017
+380,166,Satélite,2018
+381,167,Carreteras sin dormir,2020
+382,167,Fuegos de otoño,2016
+383,168,Ciudades de verano,2015
+384,168,Ciudades en blanco,2026
+385,169,Marea alta,1996
+386,170,Último tren,1997
+387,171,Calles en Málaga,1998
+388,172,Ahora,2018
+389,173,Ventanas de papel,2009
+390,173,Laberinto,1995
+391,173,Modo avión,2019
+392,173,Satélite,2009
+393,174,Luces de verano,2020
+394,174,Sin cobertura,2010
+395,175,Ahora,2011
+396,175,Marea alta,2013
+397,176,Estrellas de papel,2018
+398,176,Eco,2018
+399,176,Marea alta,2023
+400,177,Ciudades a medias,2012
+401,177,Olas de humo,2013
+402,178,Ahora,2013
+403,179,Olas de papel,2002
+404,179,Despacito no,2005
+405,179,Medianoche,2008
+406,179,Hielo,2005
+407,180,Sueños de lluvia,2003
+408,181,Estrellas sin prisa,2001
+409,182,Sueños sin prisa,2021
+410,182,Domingo,1996
+411,182,Último tren,2002
+412,182,Promesas sin dormir,1995
+413,183,Fuegos de septiembre,2002
+414,183,Fiebre,2023
+415,183,Fiebre,2024
+416,183,Ciudades sin prisa,2026
+417,184,Marea alta,2011
+418,184,Fiebre,2023
+419,184,Canciones que vuelven,1995
+420,185,Estrellas a medias,2008
+421,185,Ventanas de papel,2025
+422,185,Terraza,2008
+423,186,Domingo,2005
+424,186,Canciones de cristal,2023
+425,187,Calles de humo,2014
+426,188,Huellas de verano,1995
+427,188,Ventanas sin nombre,2017
+428,189,Estrellas de papel,2004
+429,189,Estrellas de verano,2001
+430,189,Ventanas en la orilla,2013
+431,189,Horas de neón,2017
+432,190,Promesas en blanco,2009
+433,191,Laberinto,1997
+434,192,Ventanas al amanecer,2014
+435,193,Eco,2007
+436,194,Carreteras de cristal,2007
+437,194,Canciones de otoño,2026
+438,194,Sueños de lluvia,2012
+439,195,Fiebre,1997
+440,195,Horas que vuelven,2019
+441,196,Fiebre,2013
+442,196,Ciudades en la orilla,2025
+443,197,Luces de humo,2008
+444,198,Horas de cristal,1998
+445,198,Horas de cristal,2025
+446,199,Domingos de humo,2000
+447,199,Huellas en la orilla,2015
+448,199,Horas sin prisa,1998
+449,200,Canciones sin prisa,1999
+450,200,Modo avión,2018
+451,201,Volver,2021
+452,201,Canciones de humo,2002
+453,201,Promesas de otoño,2001
+454,202,Satélite,2019
+455,203,Sueños del norte,2019
+456,203,Fuegos sin nombre,1999
+457,203,Sin cobertura,2020
+458,204,Ciudades sin dormir,2009
+459,204,Fiebre,1995
+460,205,Fuegos en Málaga,2006
+461,206,Ciudades en blanco,2022
+462,206,Sueños al amanecer,1997
+463,206,Eco,2002
+464,206,Despacito no,2025
+465,207,Ventanas a medias,2025
+466,207,Ruido blanco,2006
+467,207,Noches de septiembre,2022
+468,208,Huellas de otoño,2005
+469,209,Olas de lluvia,2020
+470,209,Fuegos sin dormir,2011
+471,210,Calles sin prisa,2012
+472,210,Sueños sin nombre,1996
+473,210,Luces en la orilla,2023
+474,211,Promesas de neón,2024
+475,211,Domingo,2010
+476,211,Estrellas en blanco,1997
+477,212,Promesas al amanecer,2017
+478,213,Fuegos a medias,1995
+479,214,Olas de cristal,2012
+480,214,Olas de papel,2008
+481,214,Hielo,2023
+482,215,Estrellas sin nombre,2004
+483,216,Luces de otoño,2005
+484,216,Domingo,2024
+485,216,Ventanas en la orilla,2007
+486,217,Modo avión,2004
+487,217,Hielo,2013
+488,218,Cicatriz,2017
+489,219,Marea alta,2021
+490,220,Modo avión,2001
+491,220,Fuegos al amanecer,2005
+492,221,Domingo,2002
+493,221,Ahora,1999
+494,222,Olas sin prisa,2010
+495,222,Fuegos del norte,2008
+496,223,Domingos de lluvia,2026
+497,223,Noches de neón,2000
+498,224,Noches del norte,2025
+499,224,Satélite,2008
+500,225,Sueños en blanco,2025
+501,226,Carreteras en Málaga,2017
+502,226,Domingos en la orilla,2001
+503,227,Estrellas de septiembre,2019
+504,227,Domingos del norte,2009
+505,228,Canciones de cristal,2001
+506,229,Noches que vuelven,2014
+507,229,Domingos de lluvia,2010
+508,230,Noches de septiembre,2000
+509,230,Fuegos de otoño,2002
+510,230,Domingos en la orilla,2002
+511,230,Olas a medias,2012
+512,231,Luces de papel,1999
+513,232,Domingos en la orilla,1996
+514,232,Terraza,1998
+515,233,Carreteras de otoño,2025
+516,233,Estrellas de verano,2013
+517,234,Ventanas de otoño,2015
+518,234,Carreteras de neón,2001
+519,235,Marea alta,2016
+520,235,Domingos de neón,2012
+521,236,Sin cobertura,2006
+522,237,Domingos sin prisa,2014
+523,237,Ventanas sin dormir,2015
+524,238,Horas sin prisa,2001
+525,238,Fiebre,2020
+526,239,Ciudades al amanecer,2019
+527,239,Promesas de verano,2006
+528,239,Marea alta,2022
+529,239,Canciones de humo,1997
+530,240,Satélite,2004
+531,240,Huellas sin prisa,2001
+532,241,Promesas de septiembre,2025
+533,241,Olas de neón,2024
+534,242,Olas de verano,2009
+535,242,Marea alta,2015
+536,243,Luces de neón,2013
+537,243,Horas de neón,2001
+538,244,Noches en Málaga,2015
+539,245,Huellas de humo,2005
+540,245,Luces al amanecer,2013
+541,245,Canciones en Málaga,2026
+542,246,Domingos en blanco,2005
+543,246,Fuegos de papel,2005
+544,246,Medianoche,2022
+545,247,Canciones del norte,2001
+546,247,Cicatriz,1998
+547,247,Terraza,1998
+548,248,Horas de lluvia,2010
+549,248,Promesas sin prisa,2001
+550,249,Noches sin nombre,1996
+551,249,Olas de verano,2003
+552,250,Estrellas en blanco,2004
+553,250,Horas en Málaga,2008
+554,250,Calles sin nombre,2020
+555,251,Estrellas de neón,2019
+556,251,Promesas en Málaga,2013
+557,252,Sueños sin prisa,2000
+558,253,Carreteras en la orilla,2017
+559,253,Canciones en Málaga,1995
+560,253,Canciones de lluvia,2022
+561,253,Calles de otoño,1997
+562,254,Ventanas de verano,2001
+563,254,Ahora,2019
+564,255,Domingos de septiembre,2001
+565,255,Noches en Málaga,2004
+566,255,Carreteras de humo,1996
+567,255,Carreteras de otoño,2019
+568,256,Ciudades de neón,2026
+569,256,Carreteras sin prisa,2007
+570,256,Marea alta,2001
+571,257,Ventanas de lluvia,2016
+572,258,Despacito no,2000
+573,258,Satélite,2011
+574,259,Promesas sin nombre,2009
+575,259,Domingo,2010
+576,260,Horas sin prisa,2023
+577,260,Canciones de cristal,2024
+578,261,Carreteras sin dormir,2014
+579,262,Domingos de papel,2010
+580,262,Fuegos de humo,2013
+581,262,Promesas del norte,2009
+582,263,Estrellas al amanecer,2000
+583,263,Promesas de septiembre,2007
+584,264,Domingo,2026
+585,264,Sueños de papel,2021
+586,265,Estrellas de verano,2006
+587,265,Calles del norte,2010
+588,266,Fuegos de verano,2018
+589,267,Sueños en la orilla,1998
+590,267,Cicatriz,2025
+591,268,Modo avión,2018
+592,268,Promesas sin nombre,2021
+593,268,Ventanas de septiembre,2009
+594,269,Carreteras de otoño,2025
+595,270,Modo avión,2001
+596,270,Horas de otoño,2011
+597,270,Sueños en Málaga,2023
+598,270,Domingos de verano,2003
+599,271,Marea alta,2005
+600,271,Olas en blanco,1997
+601,272,Horas de neón,2003
+602,273,Domingos sin dormir,2014
+603,273,Carreteras en la orilla,2026
+604,273,Horas en Málaga,2007
+605,274,Terraza,2017
+606,274,Carreteras sin nombre,2007
+607,274,Estrellas que vuelven,2018
+608,274,Modo avión,1996
+609,275,Promesas de papel,2022
+610,276,Ventanas de otoño,2026
+611,276,Sin cobertura,2007
+612,277,Hielo,2011
+613,277,Canciones en la orilla,2017
+614,277,Horas de verano,2011
+615,278,Ciudades sin nombre,1995
+616,278,Fiebre,2024
+617,279,Ahora,2026
+618,279,Promesas de neón,2000
+619,280,Sueños sin dormir,2004
+620,280,Cicatriz,2026
+621,280,Estrellas de septiembre,2013
+622,281,Domingos sin nombre,2005
+623,281,Noches sin nombre,1997
+624,282,Sueños en la orilla,2015
+625,282,Kilómetro cero,2010
+626,282,Huellas en blanco,2000
+627,283,Carreteras de verano,2003
+628,284,Luces sin prisa,2023
+629,284,Marea alta,1998
+630,285,Laberinto,2021
+631,285,Canciones sin dormir,2000
+632,285,Noches de humo,2015
+633,286,Canciones de verano,2009
+634,286,Brillo,1997
+635,287,Promesas a medias,2024
+636,288,Domingo,1997
+637,288,Noches que vuelven,2000
+638,289,Ventanas en blanco,1996
+639,290,Olas en Málaga,2022
+640,290,Hielo,2021
+641,291,Domingos en la orilla,2002
+642,291,Promesas al amanecer,2015
+643,292,Sueños de neón,2014
+644,292,Huellas del norte,2005
+645,292,Terraza,1995
+646,292,Noches que vuelven,2003
+647,293,Carreteras que vuelven,1998
+648,293,Noches de lluvia,1995
+649,294,Despacito no,1996
+650,295,Fuegos en la orilla,2015
+651,295,Luces de septiembre,2015
+652,296,Noches sin nombre,2017
+653,296,Sueños en la orilla,2006
+654,297,Carreteras en Málaga,2008
+655,297,Promesas a medias,2003
+656,298,Olas a medias,2010
+657,298,Estrellas de neón,2001
+658,299,Hielo,2019
+659,300,Canciones en Málaga,1999
+660,300,Último tren,1997
+661,300,Estrellas que vuelven,1995
+662,300,Kilómetro cero,1999
+663,301,Canciones de otoño,2015
+664,301,Promesas al amanecer,1997
+665,301,Domingos de humo,2019
+666,301,Luces de lluvia,2007
+667,302,Volver,2000
+668,302,Hielo,2002
+669,302,Horas del norte,2024
+670,303,Laberinto,2021
+671,304,Medianoche,2024
+672,304,Horas en Málaga,2012
+673,304,Noches de septiembre,2012
+674,305,Sueños de verano,2024
+675,306,Calles de papel,2002
+676,306,Huellas sin prisa,2026
+677,307,Promesas en Málaga,2001
+678,307,Cicatriz,2018
+679,307,Ciudades del norte,1997
+680,307,Ciudades en la orilla,1999
+681,308,Ventanas sin nombre,2007
+682,308,Fuegos a medias,2017
+683,308,Olas en la orilla,1999
+684,309,Ciudades de cristal,2003
+685,310,Satélite,1999
+686,310,Estrellas en Málaga,2001
+687,310,Último tren,2012
+688,311,Calles sin prisa,2008
+689,312,Fuegos de cristal,2007
+690,313,Fuegos de neón,2008
+691,313,Ventanas en la orilla,2019
+692,313,Laberinto,2021
+693,313,Canciones de papel,1998
+694,314,Carreteras sin prisa,2024
+695,314,Ciudades a medias,2014
+696,314,Despacito no,2014
+697,315,Ciudades al amanecer,2020
+698,315,Luces sin dormir,2012
+699,315,Ventanas a medias,2022
+700,315,Olas en Málaga,2015
+701,316,Noches en blanco,2012
+702,316,Fuegos de verano,2002
+703,317,Estrellas sin nombre,1995
+704,317,Carreteras en blanco,2024
+705,318,Hielo,2026
+706,318,Fiebre,2010
+707,318,Laberinto,2022
+708,319,Horas al amanecer,2014
+709,319,Brillo,2023
+710,320,Luces de lluvia,1998
+711,320,Domingo,2004
+712,320,Sueños del norte,2007
+713,321,Noches a medias,2012
+714,321,Horas sin prisa,2023
+715,322,Marea alta,2012
+716,322,Carreteras de verano,2021
+717,323,Terraza,2009
+718,323,Olas sin prisa,2002
+719,324,Terraza,2009
+720,324,Eco,2022
+721,324,Ventanas de otoño,2002
+722,325,Ruido blanco,2002
+723,326,Carreteras sin dormir,2006
+724,326,Ciudades sin nombre,2009
+725,327,Carreteras de septiembre,2019
+726,327,Eco,2013
+727,328,Luces de otoño,1999
+728,328,Huellas de verano,2018
+729,328,Ventanas sin dormir,2009
+730,329,Carreteras de papel,2024
+731,329,Ciudades de septiembre,2001
+732,330,Horas sin dormir,2021
+733,330,Canciones en blanco,2015
+734,331,Olas sin prisa,2026
+735,332,Sueños de cristal,1999
+736,332,Noches de otoño,2014
+737,332,Calles de verano,1998
+738,333,Olas de otoño,2018
+739,333,Promesas de cristal,2012
+740,334,Canciones de septiembre,2024
+741,334,Luces de neón,2003
+742,334,Domingo,2001
+743,335,Laberinto,2017
+744,335,Ruido blanco,2024
+745,336,Laberinto,2005
+746,336,Calles de papel,2012
+747,336,Horas sin dormir,2004
+748,337,Sueños en blanco,2008
+749,338,Brillo,2021
+750,339,Ciudades sin prisa,2016
+751,339,Olas que vuelven,2019
+752,339,Carreteras de neón,1996
+753,340,Noches sin dormir,2013
+754,341,Noches en la orilla,2009
+755,341,Sueños de papel,2000
+756,341,Huellas de verano,2017
+757,342,Luces sin dormir,2011
+758,342,Canciones de verano,2000
+759,343,Promesas de cristal,2022
+760,343,Brillo,2007
+761,343,Ciudades de otoño,2024
+762,343,Kilómetro cero,2013
+763,344,Despacito no,2018
+764,344,Huellas de otoño,2025
+765,345,Domingos de neón,2001
+766,345,Sueños de lluvia,2014
+767,346,Sin cobertura,2006
+768,346,Ventanas de papel,2019
+769,346,Estrellas en Málaga,2025
+770,347,Domingo,2026
+771,347,Huellas de lluvia,2023
+772,347,Fuegos de papel,2019
+773,348,Luces de humo,2021
+774,349,Brillo,2017
+775,350,Noches en la orilla,2025
+776,350,Canciones de otoño,2008
+777,351,Estrellas al amanecer,2016
+778,351,Olas de lluvia,2015
+779,352,Ruido blanco,2009
+780,353,Brillo,2020
+781,354,Sin cobertura,1995
+782,354,Domingos de humo,2000
+783,354,Cicatriz,2004
+784,354,Domingos de papel,1998
+785,355,Terraza,2007
+786,355,Huellas en blanco,2019
+787,355,Ventanas en blanco,2008
+788,356,Horas de septiembre,1997
+789,356,Promesas en la orilla,2011
+790,357,Modo avión,2006
+791,357,Modo avión,2005
+792,358,Noches sin nombre,2022
+793,358,Noches del norte,2021
+794,358,Olas sin prisa,2001
+795,358,Sin cobertura,2016
+796,359,Fuegos sin prisa,1997
+797,359,Eco,2026
+798,359,Ciudades sin nombre,2011
+799,359,Sin cobertura,2006
+800,360,Kilómetro cero,2025
+801,361,Cicatriz,2004
+802,361,Carreteras del norte,1998
+803,362,Carreteras en la orilla,2018
+804,362,Ahora,2010
+805,363,Estrellas de lluvia,2008
+806,363,Hielo,2013
+807,364,Canciones en blanco,1995
+808,364,Sin cobertura,2017
+809,364,Ciudades sin nombre,2006
+810,365,Olas sin prisa,2017
+811,365,Eco,2010
+812,366,Luces de papel,2005
+813,367,Ruido blanco,2018
+814,367,Promesas de humo,2003
+815,367,Promesas de septiembre,2021
+816,367,Canciones en blanco,1995
+817,368,Carreteras al amanecer,2018
+818,369,Ruido blanco,1999
+819,369,Carreteras sin nombre,2010
+820,369,Huellas sin nombre,2013
+821,370,Noches al amanecer,2008
+822,371,Horas de humo,2000
+823,371,Luces que vuelven,2001
+824,371,Sueños al amanecer,2000
+825,372,Horas de otoño,1998
+826,372,Fuegos al amanecer,2021
+827,372,Fiebre,2002
+828,373,Domingos sin prisa,2020
+829,373,Olas de neón,2014
+830,374,Luces sin prisa,1996
+831,375,Noches en la orilla,2004
+832,375,Luces de septiembre,2021
+833,376,Noches que vuelven,2020
+834,377,Domingos de lluvia,2006
+835,377,Volver,1999
+836,377,Horas en Málaga,2023
+837,378,Horas en blanco,1996
+838,378,Ciudades de septiembre,2022
+839,379,Sueños al amanecer,2019
+840,379,Carreteras en Málaga,2012
+841,380,Calles sin dormir,2026
+842,380,Carreteras en Málaga,2020
+843,380,Luces sin dormir,2010
+844,380,Ciudades de septiembre,1997
+845,381,Canciones de lluvia,2013
+846,381,Canciones de septiembre,1995
+847,382,Brillo,2004
+848,382,Estrellas de verano,2011
+849,382,Canciones de otoño,2017
+850,382,Carreteras sin prisa,2010
+851,383,Luces de verano,2010
+852,383,Carreteras que vuelven,2022
+853,384,Olas sin nombre,2001
+854,384,Promesas sin dormir,2014
+855,385,Ventanas de lluvia,2023
+856,385,Modo avión,1999
+857,386,Sueños de humo,2001
+858,386,Luces en la orilla,2020
+859,386,Promesas de neón,2024
+860,387,Canciones al amanecer,2014
+861,388,Huellas de verano,2012
+862,389,Despacito no,2019
+863,389,Ahora,1996
+864,390,Carreteras de otoño,2021
+865,391,Luces en Málaga,2015
+866,392,Eco,2026
+867,392,Eco,2000
+868,393,Ahora,1999
+869,393,Promesas de lluvia,2022
+870,394,Cicatriz,2025
+871,395,Horas de otoño,1995
+872,395,Canciones de papel,2003
+873,396,Sueños en Málaga,2005
+874,396,Domingo,1998
+875,397,Ciudades sin nombre,2024
+876,397,Ventanas de lluvia,2013
+877,398,Medianoche,1995
+878,399,Laberinto,2025
+879,399,Volver,2010
+880,399,Último tren,2002
+881,400,Marea alta,2017
+882,400,Despacito no,1996

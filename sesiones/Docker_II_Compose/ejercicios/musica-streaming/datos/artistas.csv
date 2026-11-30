@@ -1,0 +1,401 @@
+id,nombre,pais,genero_principal
+1,Sara Rayo,Estados Unidos,pop
+2,Los Columpios,España,rock
+3,Índigo Trío,Chile,metal
+4,Iker Brisa,España,indie
+5,Las Antenas,España,clasica
+6,Iker Kiwi,Estados Unidos,indie
+7,Ocaso Club,España,pop
+8,Los Delfines Brillantes,Reino Unido,indie
+9,Kairo Club,Colombia,rock
+10,Carmen Zafiro,Chile,reggaeton
+11,Los Cristales de Madrugada,Chile,hiphop
+12,Coral Club,México,indie
+13,Los Linternas,México,hiphop
+14,Ámbar Kids,España,metal
+15,Las Dunas Brillantes,México,indie
+16,Abril Kiwi,España,reggaeton
+17,Los Pájaros,Reino Unido,folk
+18,Selva Club,España,rnb
+19,Las Delfines Lejanos,España,electronica
+20,Sombra,España,hiphop
+21,Los Volcanes Tranquilos,Estados Unidos,rock
+22,Marea,Estados Unidos,metal
+23,Dani Marea,Colombia,electronica
+24,Las Delfines Perdidos,México,pop
+25,Mario Aurora,Reino Unido,hiphop
+26,Aurora Trío,Reino Unido,electronica
+27,Las Espejos Lejanos,España,pop
+28,Martina Zafiro,España,hiphop
+29,Iker Kairo,España,pop
+30,Los Semáforos,España,jazz
+31,Los Molinos,Colombia,pop
+32,Nico Marea,España,reggaeton
+33,Las Columpios,España,folk
+34,Los Columpios Nocturnos,España,rnb
+35,Mateo Sombra,Argentina,clasica
+36,Las Corsarios del Puerto,España,reggaeton
+37,Aurora MC,Argentina,indie
+38,Brisa,México,pop
+39,Pablo Polar,Estados Unidos,electronica
+40,Julia Lumen,España,indie
+41,Las Espejos Magnéticos,Estados Unidos,rnb
+42,Las Corsarios,España,folk
+43,Las Cerezos Eléctricos,España,indie
+44,Ámbar Trío,Reino Unido,flamenco
+45,Kiwi MC,España,indie
+46,Los Luciérnagas,México,reggaeton
+47,Las Faros del Puerto,México,rnb
+48,Pablo Selva,México,indie
+49,Teo Índigo,España,indie
+50,Mario Lumen,Reino Unido,electronica
+51,Las Brújulas,Estados Unidos,flamenco
+52,Las Molinos de Cobre,Estados Unidos,hiphop
+53,Los Cerezos,México,pop
+54,Nébula Club,Colombia,rnb
+55,Las Gaviotas del Sur,México,metal
+56,Los Glaciares,España,hiphop
+57,Los Persianas,Argentina,pop
+58,Ámbar Sound,Reino Unido,electronica
+59,Selva MC,España,indie
+60,Índigo Sound,Reino Unido,pop
+61,Los Pájaros de Papel,Estados Unidos,folk
+62,Los Veletas,España,pop
+63,Kairo Sound,España,rock
+64,Los Gaviotas Brillantes,Reino Unido,electronica
+65,Los Espejos del Puerto,España,indie
+66,Mario Kairo,España,folk
+67,Las Mapas,México,pop
+68,Las Persianas Eléctricos,España,rock
+69,Bruno Polar,Argentina,hiphop
+70,Los Tejados,España,jazz
+71,Los Medusas,España,metal
+72,Leo Nébula,Francia,reggaeton
+73,Las Satélites Perdidos,España,metal
+74,Los Dunas,Reino Unido,hiphop
+75,Nómada Sound,Reino Unido,reggaeton
+76,Las Mareas,Argentina,flamenco
+77,Vera Nébula,Colombia,reggaeton
+78,Las Relámpagos Perdidos,Chile,hiphop
+79,Rayo MC,España,reggaeton
+80,Hugo Aurora,Reino Unido,reggaeton
+81,Sombra Kids,España,pop
+82,Los Corsarios,España,indie
+83,Nómada MC,España,indie
+84,Lumen MC,Reino Unido,rock
+85,Noa Polar,México,folk
+86,Los Gaviotas Lejanos,Francia,clasica
+87,Los Volcanes Dorados,Francia,jazz
+88,Lola Kairo,Francia,hiphop
+89,Brisa Kids,Reino Unido,reggaeton
+90,Las Glaciares Invisibles,España,rock
+91,Las Antenas Magnéticos,Argentina,metal
+92,Los Brújulas,Reino Unido,rock
+93,Las Cerezos,Colombia,clasica
+94,Mateo Coral,España,reggaeton
+95,Julia Brisa,Colombia,rock
+96,Teo Sombra,España,folk
+97,Alba Nómada,España,rock
+98,Los Halcones,Reino Unido,reggaeton
+99,Nico Coral,Estados Unidos,metal
+100,Los Tormentas,Colombia,indie
+101,Martina Índigo,México,metal
+102,Dani Aurora,México,reggaeton
+103,Bruno Marea,México,metal
+104,Las Cohetes,Colombia,clasica
+105,Mateo Nébula,México,indie
+106,Teo Coral,Reino Unido,indie
+107,Leo Brisa,Argentina,pop
+108,Las Brújulas Azules,España,folk
+109,Bruno Ocaso,España,hiphop
+110,Kairo,España,rnb
+111,Sara Kairo,España,metal
+112,Iker Nébula,España,flamenco
+113,Leo Marea,Reino Unido,pop
+114,Ocaso,Colombia,rock
+115,Las Faros Nocturnos,España,rnb
+116,Iker Coral,Colombia,hiphop
+117,Julia Índigo,Francia,pop
+118,Sara Nébula,Chile,folk
+119,Los Bengalas,España,rock
+120,Las Cerezos Magnéticos,España,pop
+121,Julia Ámbar,España,pop
+122,Los Dunas Invisibles,España,rock
+123,Los Ventiladores,España,pop
+124,Las Molinos,Colombia,electronica
+125,Lumen Kids,Reino Unido,pop
+126,Las Cerezos Brillantes,Argentina,reggaeton
+127,Selva Trío,España,pop
+128,Las Medusas,México,hiphop
+129,Los Pájaros Dorados,España,folk
+130,Alba Trueno,Colombia,pop
+131,Polar,México,hiphop
+132,Las Cometas,México,pop
+133,Índigo MC,España,pop
+134,Los Cometas,España,pop
+135,Leo Sombra,México,rock
+136,Sara Ámbar,México,hiphop
+137,Los Sirenas,México,indie
+138,Los Volcanes,Argentina,rnb
+139,Aurora Kids,Colombia,electronica
+140,Los Cristales,México,electronica
+141,Sombra Sound,México,reggaeton
+142,Las Dunas,España,flamenco
+143,Carmen Nómada,México,electronica
+144,Las Ventiladores Eléctricos,España,pop
+145,Las Mareas Lejanos,Estados Unidos,hiphop
+146,Abril Nómada,México,folk
+147,Las Bengalas Salvajes,Argentina,rnb
+148,Hugo Zafiro,España,pop
+149,Zafiro MC,España,rock
+150,Kairo MC,España,hiphop
+151,Trueno,Colombia,rnb
+152,Los Luciérnagas Azules,Estados Unidos,reggaeton
+153,Marea Trío,Reino Unido,indie
+154,Zafiro,Estados Unidos,folk
+155,Lola Brisa,España,flamenco
+156,Los Volcanes Magnéticos,Estados Unidos,hiphop
+157,Alba Aurora,España,pop
+158,Julia Coral,España,pop
+159,Los Cohetes,Chile,folk
+160,Inés Nómada,México,rock
+161,Las Persianas de Madrugada,Francia,metal
+162,Kairo Kids,España,pop
+163,Pablo Aurora,España,pop
+164,Las Espejos Eléctricos,España,reggaeton
+165,Vera Aurora,Colombia,jazz
+166,Brisa MC,Argentina,folk
+167,Leo Nómada,España,rock
+168,Lola Lumen,Estados Unidos,rock
+169,Las Cometas Lejanos,España,hiphop
+170,Trueno Sound,España,electronica
+171,Las Mapas Azules,España,reggaeton
+172,Rayo Sound,México,rock
+173,Índigo Kids,España,pop
+174,Los Satélites,España,reggaeton
+175,Nico Polar,Reino Unido,rock
+176,Leo Coral,España,clasica
+177,Sara Sombra,España,metal
+178,Alba Brisa,Argentina,rnb
+179,Hugo Selva,México,pop
+180,Las Delfines,Reino Unido,rnb
+181,Vera Índigo,España,metal
+182,Polar Sound,Estados Unidos,rock
+183,Las Faros Perdidos,España,clasica
+184,Las Volcanes del Sur,México,rock
+185,Selva,España,electronica
+186,Pablo Brisa,España,flamenco
+187,Marea Sound,España,hiphop
+188,Las Pájaros,España,reggaeton
+189,Nómada Kids,España,hiphop
+190,Lumen,Francia,reggaeton
+191,Nébula Sound,Reino Unido,electronica
+192,Iker Rayo,Estados Unidos,flamenco
+193,Las Cristales,Argentina,hiphop
+194,Las Columpios Lejanos,Argentina,hiphop
+195,Los Mareas,España,metal
+196,Carmen Aurora,Estados Unidos,electronica
+197,Inés Selva,México,rnb
+198,Leo Índigo,España,reggaeton
+199,Sara Ocaso,España,rock
+200,Teo Selva,España,rock
+201,Los Faros,España,rock
+202,Los Satélites del Sur,Reino Unido,electronica
+203,Alba Nébula,España,metal
+204,Los Glaciares Nocturnos,Argentina,rock
+205,Trueno Trío,España,rnb
+206,Dani Índigo,España,metal
+207,Trueno MC,Argentina,electronica
+208,Las Cristales del Puerto,España,electronica
+209,Inés Índigo,España,reggaeton
+210,Las Columpios de Cobre,España,flamenco
+211,Las Relámpagos,Reino Unido,hiphop
+212,Las Espejos de Cobre,Estados Unidos,electronica
+213,Coral Sound,Reino Unido,rnb
+214,Nico Aurora,España,pop
+215,Mateo Rayo,Reino Unido,electronica
+216,Los Acantilados,Estados Unidos,hiphop
+217,Noa Kairo,México,pop
+218,Los Delfines Azules,España,indie
+219,Vera Selva,España,rock
+220,Iker Ámbar,Estados Unidos,pop
+221,Las Linternas Invisibles,España,flamenco
+222,Los Medusas Azules,México,pop
+223,Trueno Club,Estados Unidos,hiphop
+224,Inés Marea,Estados Unidos,hiphop
+225,Las Espejos,Estados Unidos,reggaeton
+226,Sara Brisa,España,rock
+227,Nébula,México,reggaeton
+228,Los Corsarios de Papel,México,hiphop
+229,Sombra MC,España,folk
+230,Las Glaciares de Agosto,Estados Unidos,indie
+231,Las Faros Brillantes,España,rock
+232,Los Tormentas Tranquilos,España,rock
+233,Los Cometas de Neón,Reino Unido,hiphop
+234,Trueno Kids,España,flamenco
+235,Las Tormentas,Argentina,rock
+236,Las Veletas,España,indie
+237,Los Espejos del Sur,España,pop
+238,Las Tejados de Neón,España,reggaeton
+239,Los Cohetes de Madrugada,España,pop
+240,Los Mareas del Puerto,México,hiphop
+241,Zafiro Trío,España,pop
+242,Nómada Trío,México,pop
+243,Las Antenas de Madrugada,España,flamenco
+244,Los Espejos Tranquilos,Estados Unidos,jazz
+245,Las Luciérnagas Azules,Estados Unidos,electronica
+246,Dani Zafiro,España,electronica
+247,Las Tejados,México,rnb
+248,Mario Kiwi,Reino Unido,clasica
+249,Iker Lumen,España,metal
+250,Las Gaviotas de Papel,Colombia,electronica
+251,Las Cerezos Dorados,Argentina,folk
+252,Abril Coral,Estados Unidos,pop
+253,Nico Trueno,Francia,reggaeton
+254,Kiwi Kids,España,rock
+255,Bruno Rayo,España,indie
+256,Noa Zafiro,Argentina,pop
+257,Rayo Trío,Estados Unidos,indie
+258,Lumen Sound,España,pop
+259,Los Mapas Salvajes,Francia,folk
+260,Mateo Nómada,Francia,reggaeton
+261,Las Espejos del Sur,España,reggaeton
+262,Las Gaviotas Salvajes,México,flamenco
+263,Noa Rayo,España,rock
+264,Martina Coral,Estados Unidos,pop
+265,Las Faros,España,reggaeton
+266,Las Cerezos de Neón,Reino Unido,hiphop
+267,Teo Rayo,España,rock
+268,Noa Ocaso,Chile,folk
+269,Lumen Trío,Chile,pop
+270,Bruno Kiwi,Reino Unido,reggaeton
+271,Los Acantilados de Neón,Francia,rnb
+272,Vera Lumen,Francia,folk
+273,Martina Aurora,Argentina,electronica
+274,Las Semáforos,Chile,rock
+275,Pablo Ocaso,Chile,pop
+276,Mateo Lumen,España,reggaeton
+277,Los Tejados del Sur,Estados Unidos,indie
+278,Los Volcanes Brillantes,Colombia,electronica
+279,Carmen Selva,Colombia,metal
+280,Las Volcanes,España,flamenco
+281,Julia Kairo,Estados Unidos,indie
+282,Sara Nómada,España,rock
+283,Las Cohetes de Madrugada,España,electronica
+284,Las Antenas de Cobre,Colombia,flamenco
+285,Las Antenas de Agosto,España,flamenco
+286,Los Luciérnagas de Neón,España,reggaeton
+287,Polar MC,México,hiphop
+288,Abril Índigo,España,hiphop
+289,Los Antenas,España,indie
+290,Vera Brisa,España,electronica
+291,Teo Nómada,México,reggaeton
+292,Ocaso Trío,España,pop
+293,Las Luciérnagas,Colombia,reggaeton
+294,Los Glaciares Azules,España,reggaeton
+295,Los Cerezos del Puerto,Colombia,pop
+296,Las Bengalas Brillantes,México,rock
+297,Sara Kiwi,México,pop
+298,Los Dunas Perdidos,Reino Unido,flamenco
+299,Sara Aurora,España,indie
+300,Noa Brisa,España,jazz
+301,Julia Zafiro,España,rnb
+302,Lola Índigo,Estados Unidos,rock
+303,Los Relámpagos,Argentina,pop
+304,Bruno Zafiro,México,indie
+305,Las Glaciares,Estados Unidos,flamenco
+306,Las Mareas del Sur,Estados Unidos,rock
+307,Las Mareas de Madrugada,España,folk
+308,Mario Coral,España,reggaeton
+309,Vera Kairo,Estados Unidos,pop
+310,Los Espejos,Estados Unidos,rnb
+311,Las Cristales Magnéticos,Chile,indie
+312,Ocaso Kids,España,electronica
+313,Los Brújulas Azules,España,indie
+314,Inés Lumen,España,pop
+315,Los Cohetes Invisibles,Chile,reggaeton
+316,Rayo,España,rock
+317,Teo Marea,España,rnb
+318,Lola Nómada,España,rock
+319,Pablo Zafiro,México,pop
+320,Las Brújulas del Sur,España,rock
+321,Las Cristales de Papel,España,pop
+322,Selva Sound,España,metal
+323,Abril Trueno,Argentina,reggaeton
+324,Los Sirenas de Madrugada,Argentina,pop
+325,Las Halcones Eléctricos,España,jazz
+326,Los Cerezos de Madrugada,México,clasica
+327,Los Cohetes Magnéticos,España,indie
+328,Mateo Zafiro,México,reggaeton
+329,Alba Zafiro,España,electronica
+330,Mario Brisa,México,jazz
+331,Los Relámpagos Eléctricos,España,clasica
+332,Los Molinos Nocturnos,Reino Unido,pop
+333,Kiwi,España,rnb
+334,Bruno Trueno,Chile,pop
+335,Índigo,Argentina,metal
+336,Noa Coral,Reino Unido,metal
+337,Kairo Trío,Reino Unido,indie
+338,Las Satélites,España,electronica
+339,Zafiro Kids,México,pop
+340,Pablo Rayo,España,rnb
+341,Zafiro Sound,Estados Unidos,metal
+342,Las Persianas,Chile,rnb
+343,Sara Polar,Reino Unido,reggaeton
+344,Abril Marea,México,flamenco
+345,Teo Kiwi,México,pop
+346,Sombra Club,España,metal
+347,Bruno Índigo,España,rnb
+348,Inés Trueno,España,pop
+349,Rayo Kids,España,metal
+350,Noa Marea,Argentina,pop
+351,Los Faros de Madrugada,España,rock
+352,Los Pájaros Azules,España,rock
+353,Las Faros Dorados,Reino Unido,hiphop
+354,Nico Zafiro,México,pop
+355,Los Halcones Dorados,México,pop
+356,Las Ventiladores Tranquilos,España,reggaeton
+357,Ámbar MC,Estados Unidos,flamenco
+358,Las Ventiladores,España,flamenco
+359,Martina Ámbar,España,reggaeton
+360,Los Semáforos Brillantes,Colombia,clasica
+361,Las Espejos de Madrugada,España,hiphop
+362,Las Cohetes Brillantes,España,indie
+363,Abril Zafiro,Argentina,flamenco
+364,Aurora,España,rock
+365,Los Luciérnagas Eléctricos,España,flamenco
+366,Vera Ámbar,Argentina,pop
+367,Mateo Índigo,España,pop
+368,Carmen Trueno,Argentina,pop
+369,Alba Selva,España,rnb
+370,Los Mapas de Neón,España,rock
+371,Los Veletas de Agosto,España,flamenco
+372,Noa Aurora,España,indie
+373,Dani Coral,Estados Unidos,hiphop
+374,Las Glaciares de Madrugada,España,hiphop
+375,Los Volcanes del Sur,España,rock
+376,Las Dunas de Neón,Estados Unidos,reggaeton
+377,Las Luciérnagas de Papel,Estados Unidos,electronica
+378,Martina Marea,Argentina,clasica
+379,Los Delfines,Reino Unido,pop
+380,Kiwi Club,Estados Unidos,indie
+381,Las Cometas Salvajes,España,hiphop
+382,Ámbar,España,flamenco
+383,Julia Nébula,México,indie
+384,Los Corsarios Magnéticos,España,reggaeton
+385,Los Cerezos Tranquilos,España,pop
+386,Las Delfines Azules,Colombia,rnb
+387,Los Persianas Dorados,España,rnb
+388,Los Medusas de Papel,España,reggaeton
+389,Nico Sombra,España,clasica
+390,Las Tormentas Lejanos,España,pop
+391,Noa Nébula,Colombia,pop
+392,Inés Nébula,España,rnb
+393,Inés Rayo,México,pop
+394,Las Glaciares de Cobre,Argentina,indie
+395,Las Sirenas Brillantes,Argentina,indie
+396,Coral,España,hiphop
+397,Hugo Lumen,España,rnb
+398,Las Mapas del Sur,Estados Unidos,flamenco
+399,Mario Nómada,España,indie
+400,Ocaso MC,España,pop

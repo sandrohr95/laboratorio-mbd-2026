@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect width="960" height="470" rx="18" fill="#ffffff"/>
+  <rect x="24" y="24" width="440" height="422" rx="12" fill="#1e1e1e"/>
+  <text x="44" y="50" font-size="13" fill="#9a9a9a" font-family="ui-monospace, Menlo, monospace">compose.yaml</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#e6e6e6">
+    <text x="44" y="86"><tspan fill="#f0a35e">services</tspan>:</text>
+    <text x="44" y="114">&#160;&#160;<tspan fill="#b5d334">db</tspan>:</text>
+    <text x="44" y="142">&#160;&#160;&#160;&#160;<tspan fill="#7cc4ff">image</tspan>: postgres:17-alpine</text>
+    <text x="44" y="170">&#160;&#160;&#160;&#160;<tspan fill="#7cc4ff">env_file</tspan>: .env</text>
+    <text x="44" y="198">&#160;&#160;&#160;&#160;<tspan fill="#7cc4ff">ports</tspan>:</text>
+    <text x="44" y="226">&#160;&#160;&#160;&#160;&#160;&#160;- <tspan fill="#f2c66d">"5433:5432"</tspan></text>
+    <text x="44" y="254">&#160;&#160;&#160;&#160;<tspan fill="#7cc4ff">volumes</tspan>:</text>
+    <text x="44" y="282">&#160;&#160;&#160;&#160;&#160;&#160;- datos-pg:/var/lib/postgresql/data</text>
+    <text x="44" y="310">&#160;&#160;<tspan fill="#b5d334">adminer</tspan>:</text>
+    <text x="44" y="338">&#160;&#160;&#160;&#160;<tspan fill="#7cc4ff">image</tspan>: adminer:5.4.1</text>
+    <text x="44" y="366">&#160;&#160;&#160;&#160;<tspan fill="#7cc4ff">depends_on</tspan>: [db]</text>
+    <text x="44" y="394">&#160;&#160;&#160;&#160;<tspan fill="#9a9a9a">ports: ...</tspan></text>
+    <text x="44" y="422"><tspan fill="#f0a35e">volumes</tspan>:</text>
+    <text x="44" y="440" font-size="14">&#160;&#160;datos-pg:</text>
+  </g>
+
+  <g font-size="14" fill="#1f1f1f">
+    <line x1="140" y1="81" x2="500" y2="70" stroke="#f0a35e" stroke-width="1.5"/>
+    <rect x="500" y="52" width="436" height="34" rx="8" fill="#fff3e4" stroke="#db7810"/>
+    <text x="512" y="74"><tspan font-weight="700">services</tspan>: un contenedor por servicio</text>
+
+    <line x1="90" y1="109" x2="500" y2="112" stroke="#8aa61f" stroke-width="1.5"/>
+    <rect x="500" y="96" width="436" height="34" rx="8" fill="#f6fbea" stroke="#8aa61f"/>
+    <text x="512" y="118">El nombre del servicio es su <tspan font-weight="700">nombre en la red</tspan></text>
+
+    <line x1="350" y1="137" x2="500" y2="156" stroke="#2f80c8" stroke-width="1.5"/>
+    <rect x="500" y="140" width="436" height="34" rx="8" fill="#f3f8fd" stroke="#2f80c8"/>
+    <text x="512" y="162"><tspan font-weight="700">image</tspan>: de qué imagen sale (o <tspan font-family="ui-monospace, Menlo, monospace">build: .</tspan>)</text>
+
+    <line x1="210" y1="165" x2="500" y2="200" stroke="#2f80c8" stroke-width="1.5"/>
+    <rect x="500" y="184" width="436" height="34" rx="8" fill="#f3f8fd" stroke="#2f80c8"/>
+    <text x="512" y="206"><tspan font-weight="700">env_file</tspan>: variables del archivo .env (como -e)</text>
+
+    <line x1="210" y1="221" x2="500" y2="244" stroke="#2f80c8" stroke-width="1.5"/>
+    <rect x="500" y="228" width="436" height="34" rx="8" fill="#f3f8fd" stroke="#2f80c8"/>
+    <text x="512" y="250"><tspan font-weight="700">ports</tspan>: "fuera:dentro", como -p</text>
+
+    <line x1="440" y1="277" x2="500" y2="288" stroke="#2f80c8" stroke-width="1.5"/>
+    <rect x="500" y="272" width="436" height="34" rx="8" fill="#f3f8fd" stroke="#2f80c8"/>
+    <text x="512" y="294"><tspan font-weight="700">volumes</tspan>: volumen o carpeta, como -v</text>
+
+    <line x1="260" y1="361" x2="500" y2="342" stroke="#2f80c8" stroke-width="1.5"/>
+    <rect x="500" y="326" width="436" height="34" rx="8" fill="#f3f8fd" stroke="#2f80c8"/>
+    <text x="512" y="348"><tspan font-weight="700">depends_on</tspan>: arranca antes los de la lista</text>
+
+    <line x1="130" y1="417" x2="500" y2="410" stroke="#f0a35e" stroke-width="1.5"/>
+    <rect x="500" y="392" width="436" height="34" rx="8" fill="#fff3e4" stroke="#db7810"/>
+    <text x="512" y="414"><tspan font-weight="700">volumes</tspan> del final: declara los volúmenes con nombre</text>
+  </g>
+</svg>

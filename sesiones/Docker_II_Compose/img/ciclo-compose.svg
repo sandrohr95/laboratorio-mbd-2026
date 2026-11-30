@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ca" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+    <marker id="cr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+  </defs>
+  <rect width="960" height="360" rx="18" fill="#ffffff"/>
+
+  <!-- estados -->
+  <g font-size="15">
+    <rect x="30" y="130" width="170" height="100" rx="12" fill="#f5f5f5" stroke="#999" stroke-width="2"/>
+    <text x="115" y="166" text-anchor="middle" font-weight="700" fill="#1f1f1f">Nada</text>
+    <text x="115" y="190" text-anchor="middle" font-size="13" fill="#555">solo compose.yaml</text>
+    <text x="115" y="208" text-anchor="middle" font-size="13" fill="#555">y tu código</text>
+
+    <rect x="320" y="40" width="300" height="110" rx="12" fill="#f6fbea" stroke="#8aa61f" stroke-width="2.5"/>
+    <text x="470" y="70" text-anchor="middle" font-weight="700" fill="#1f1f1f">En marcha</text>
+    <text x="470" y="96" text-anchor="middle" font-size="13" fill="#444">contenedores funcionando</text>
+    <text x="470" y="116" text-anchor="middle" font-size="13" fill="#444">red del proyecto</text>
+    <text x="470" y="136" text-anchor="middle" font-size="13" fill="#a65a08" font-weight="700">volumen con tus datos</text>
+
+    <rect x="740" y="40" width="190" height="110" rx="12" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+    <text x="835" y="70" text-anchor="middle" font-weight="700" fill="#1f1f1f">Parado</text>
+    <text x="835" y="96" text-anchor="middle" font-size="13" fill="#444">contenedores parados</text>
+    <text x="835" y="116" text-anchor="middle" font-size="13" fill="#444">red</text>
+    <text x="835" y="136" text-anchor="middle" font-size="13" fill="#a65a08" font-weight="700">volumen</text>
+
+    <rect x="320" y="220" width="300" height="100" rx="12" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+    <text x="470" y="252" text-anchor="middle" font-weight="700" fill="#1f1f1f">Solo el volumen</text>
+    <text x="470" y="278" text-anchor="middle" font-size="13" fill="#444">sin contenedores ni red</text>
+    <text x="470" y="298" text-anchor="middle" font-size="13" fill="#a65a08" font-weight="700">tus datos siguen ahí</text>
+  </g>
+
+  <!-- transiciones -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700">
+    <path d="M200,160 C250,130 270,100 314,96" fill="none" stroke="#555" stroke-width="2.5" marker-end="url(#ca)"/>
+    <text x="196" y="112" fill="#1f1f1f">up -d</text>
+
+    <path d="M620,80 L734,80" fill="none" stroke="#555" stroke-width="2.5" marker-end="url(#ca)"/>
+    <text x="656" y="72" fill="#1f1f1f">stop</text>
+    <path d="M740,118 L626,118" fill="none" stroke="#555" stroke-width="2.5" marker-end="url(#ca)"/>
+    <text x="652" y="138" fill="#1f1f1f">start</text>
+
+    <path d="M430,150 L430,214" fill="none" stroke="#555" stroke-width="2.5" marker-end="url(#ca)"/>
+    <text x="368" y="190" fill="#1f1f1f">down</text>
+    <path d="M510,214 L510,156" fill="none" stroke="#555" stroke-width="2.5" marker-end="url(#ca)"/>
+    <text x="520" y="190" fill="#1f1f1f">up -d</text>
+
+    <path d="M320,290 C250,300 200,280 160,236" fill="none" stroke="#c0392b" stroke-width="2.5" marker-end="url(#cr)"/>
+    <text x="164" y="300" fill="#c0392b">down -v</text>
+    <text x="164" y="318" fill="#c0392b" font-family="system-ui, sans-serif" font-weight="400" font-size="12">borra los datos</text>
+  </g>
+</svg>

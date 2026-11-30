@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="cf" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+  </defs>
+  <rect width="960" height="360" rx="18" fill="#ffffff"/>
+
+  <!-- Sin volumen -->
+  <text x="230" y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#1f1f1f">Sin volumen</text>
+  <rect x="70" y="62" width="320" height="56" rx="8" fill="#ffe1e1" stroke="#c0392b" stroke-width="2"/>
+  <text x="230" y="86" text-anchor="middle" font-size="15" font-weight="700" fill="#1f1f1f">Capa de escritura del contenedor</text>
+  <text x="230" y="106" text-anchor="middle" font-size="13" fill="#8a2a20">aquí van tus tablas · se borra con docker rm</text>
+  <rect x="70" y="126" width="320" height="40" rx="8" fill="#eeeeee" stroke="#999" stroke-width="1.5"/>
+  <text x="230" y="151" text-anchor="middle" font-size="14" fill="#444">capa: PostgreSQL 17</text>
+  <rect x="70" y="172" width="320" height="40" rx="8" fill="#eeeeee" stroke="#999" stroke-width="1.5"/>
+  <text x="230" y="197" text-anchor="middle" font-size="14" fill="#444">capa: librerías</text>
+  <rect x="70" y="218" width="320" height="40" rx="8" fill="#eeeeee" stroke="#999" stroke-width="1.5"/>
+  <text x="230" y="243" text-anchor="middle" font-size="14" fill="#444">capa: Alpine Linux</text>
+  <path d="M56,124 L48,124 L48,262 L56,262" fill="none" stroke="#777" stroke-width="2"/>
+  <text x="40" y="196" text-anchor="middle" font-size="12" fill="#777" transform="rotate(-90 40 196)">imagen (solo lectura)</text>
+  <text x="230" y="300" text-anchor="middle" font-size="14" fill="#c0392b" font-weight="700">docker rm db  →  los datos desaparecen</text>
+
+  <line x1="480" y1="30" x2="480" y2="330" stroke="#ddd" stroke-width="2"/>
+
+  <!-- Con volumen -->
+  <text x="720" y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#1f1f1f">Con volumen</text>
+  <rect x="540" y="62" width="250" height="56" rx="8" fill="#fff6ec" stroke="#db7810" stroke-width="2"/>
+  <text x="665" y="86" text-anchor="middle" font-size="15" font-weight="700" fill="#1f1f1f">Capa de escritura</text>
+  <text x="665" y="106" text-anchor="middle" font-size="12" fill="#a65a08" font-family="ui-monospace, Menlo, monospace">/var/lib/postgresql/data →</text>
+  <rect x="540" y="126" width="250" height="40" rx="8" fill="#eeeeee" stroke="#999" stroke-width="1.5"/>
+  <text x="665" y="151" text-anchor="middle" font-size="14" fill="#444">capa: PostgreSQL 17</text>
+  <rect x="540" y="172" width="250" height="40" rx="8" fill="#eeeeee" stroke="#999" stroke-width="1.5"/>
+  <text x="665" y="197" text-anchor="middle" font-size="14" fill="#444">capa: librerías</text>
+  <rect x="540" y="218" width="250" height="40" rx="8" fill="#eeeeee" stroke="#999" stroke-width="1.5"/>
+  <text x="665" y="243" text-anchor="middle" font-size="14" fill="#444">capa: Alpine Linux</text>
+
+  <g transform="translate(822,110)">
+    <ellipse cx="50" cy="14" rx="50" ry="14" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+    <path d="M0,14 L0,110 A50,14 0 0 0 100,110 L100,14" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+    <ellipse cx="50" cy="14" rx="50" ry="14" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+    <text x="50" y="62" text-anchor="middle" font-size="14" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">musica-pg</text>
+    <text x="50" y="82" text-anchor="middle" font-size="12" fill="#a65a08">volumen</text>
+    <text x="50" y="100" text-anchor="middle" font-size="12" fill="#a65a08">tus tablas</text>
+  </g>
+  <line x1="790" y1="90" x2="840" y2="140" stroke="#db7810" stroke-width="3" marker-end="url(#cf)"/>
+  <text x="720" y="300" text-anchor="middle" font-size="14" fill="#2e7d32" font-weight="700">docker rm db  →  el volumen sigue ahí</text>
+  <text x="720" y="322" text-anchor="middle" font-size="13" fill="#555">otro contenedor con -v musica-pg:... recupera los datos</text>
+</svg>

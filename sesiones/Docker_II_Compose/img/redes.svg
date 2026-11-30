@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ra" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="rg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="rr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+  </defs>
+  <rect width="960" height="400" rx="18" fill="#ffffff"/>
+
+  <!-- ordenador -->
+  <rect x="24" y="24" width="912" height="352" rx="16" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="44" y="52" font-size="16" font-weight="700" fill="#2f80c8">Tu ordenador</text>
+  <rect x="44" y="70" width="150" height="54" rx="10" fill="#dceefd" stroke="#2f80c8" stroke-width="1.5"/>
+  <text x="60" y="94" font-size="15" font-weight="700" fill="#1f1f1f">Navegador</text>
+  <text x="60" y="113" font-size="12" fill="#444" font-family="ui-monospace, Menlo, monospace">localhost:8081</text>
+
+  <!-- red por defecto -->
+  <rect x="44" y="150" width="380" height="206" rx="12" fill="#fbfbfb" stroke="#999" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="62" y="176" font-size="14" font-weight="700" fill="#555" font-family="ui-monospace, Menlo, monospace">red bridge (por defecto)</text>
+  <rect x="66" y="200" width="140" height="58" rx="10" fill="#ffffff" stroke="#8aa61f" stroke-width="2"/>
+  <text x="82" y="224" font-size="15" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">db</text>
+  <text x="82" y="244" font-size="12" fill="#555" font-family="ui-monospace, Menlo, monospace">172.17.0.2</text>
+  <rect x="262" y="200" width="140" height="58" rx="10" fill="#ffffff" stroke="#8aa61f" stroke-width="2"/>
+  <text x="278" y="224" font-size="15" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">otro</text>
+  <text x="278" y="244" font-size="12" fill="#555">contenedor</text>
+  <line x1="262" y1="218" x2="212" y2="218" stroke="#5c7212" stroke-width="2.5" marker-end="url(#rg)"/>
+  <text x="234" y="211" text-anchor="middle" font-size="11" fill="#5c7212" font-weight="700">IP</text>
+  <line x1="262" y1="242" x2="212" y2="242" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#rr)"/>
+  <text x="234" y="270" text-anchor="middle" font-size="11" fill="#c0392b" font-weight="700">"db" ✗</text>
+  <text x="66" y="300" font-size="13" fill="#444">Se ven por dirección IP, pero no por nombre,</text>
+  <text x="66" y="318" font-size="13" fill="#444">y las IP cambian con cada contenedor.</text>
+  <text x="66" y="342" font-size="13" fill="#c0392b" font-weight="700">localhost = el propio contenedor</text>
+
+  <!-- red propia -->
+  <rect x="456" y="150" width="460" height="206" rx="12" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="474" y="176" font-size="14" font-weight="700" fill="#5c7212" font-family="ui-monospace, Menlo, monospace">red musica-red (tuya, con DNS)</text>
+  <rect x="478" y="200" width="160" height="70" rx="10" fill="#ffffff" stroke="#8aa61f" stroke-width="2"/>
+  <text x="494" y="226" font-size="15" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">adminer</text>
+  <text x="494" y="246" font-size="12" fill="#555">escucha en 8080</text>
+  <text x="494" y="262" font-size="12" fill="#db7810" font-weight="700">publicado: 8081</text>
+  <rect x="736" y="200" width="160" height="70" rx="10" fill="#ffffff" stroke="#8aa61f" stroke-width="2"/>
+  <text x="752" y="226" font-size="15" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">db</text>
+  <text x="752" y="246" font-size="12" fill="#555">escucha en 5432</text>
+  <text x="752" y="262" font-size="12" fill="#777">sin publicar</text>
+  <line x1="638" y1="235" x2="730" y2="235" stroke="#5c7212" stroke-width="3" marker-end="url(#rg)"/>
+  <text x="684" y="226" text-anchor="middle" font-size="12" font-weight="700" fill="#5c7212" font-family="ui-monospace, Menlo, monospace">db:5432</text>
+  <text x="478" y="304" font-size="13" fill="#444">Se llaman por su nombre, en el puerto interno.</text>
+  <text x="478" y="322" font-size="13" fill="#444">Solo se publica lo que debe verse desde fuera.</text>
+
+  <!-- puerto publicado -->
+  <path d="M194,97 H440 V235 H472" fill="none" stroke="#db7810" stroke-width="3" marker-end="url(#ra)"/>
+  <text x="214" y="89" font-size="13" font-weight="700" fill="#db7810" font-family="ui-monospace, Menlo, monospace">-p 8081:8080 (fuera:dentro)</text>
+</svg>

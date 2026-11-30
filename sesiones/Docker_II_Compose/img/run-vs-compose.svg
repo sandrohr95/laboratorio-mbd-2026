@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect width="960" height="440" rx="18" fill="#ffffff"/>
+  <text x="240" y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#1f1f1f">Con docker run</text>
+  <text x="720" y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#1f1f1f">Con compose.yaml</text>
+
+  <rect x="24" y="58" width="432" height="356" rx="12" fill="#1e1e1e"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#e6e6e6">
+    <text x="40" y="90"><tspan fill="#b5d334">$</tspan> docker network create <tspan fill="#c39bd3">musica-red</tspan></text>
+    <text x="40" y="120"><tspan fill="#b5d334">$</tspan> docker volume create <tspan fill="#f0a35e">musica-pg</tspan></text>
+    <text x="40" y="160"><tspan fill="#b5d334">$</tspan> docker run -d <tspan fill="#7cc4ff">--name db</tspan> \</text>
+    <text x="40" y="184">&#160;&#160;&#160;&#160;<tspan fill="#c39bd3">--network musica-red</tspan> \</text>
+    <text x="40" y="208">&#160;&#160;&#160;&#160;<tspan fill="#f2c66d">-e POSTGRES_PASSWORD=...</tspan> \</text>
+    <text x="40" y="232">&#160;&#160;&#160;&#160;<tspan fill="#f0a35e">-v musica-pg:/var/lib/postgresql/data</tspan> \</text>
+    <text x="40" y="256">&#160;&#160;&#160;&#160;<tspan fill="#7cc4ff">postgres:17-alpine</tspan></text>
+    <text x="40" y="296"><tspan fill="#b5d334">$</tspan> docker run -d <tspan fill="#7cc4ff">--name adminer</tspan> \</text>
+    <text x="40" y="320">&#160;&#160;&#160;&#160;<tspan fill="#c39bd3">--network musica-red</tspan> \</text>
+    <text x="40" y="344">&#160;&#160;&#160;&#160;<tspan fill="#9fd8a0">-p 8081:8080</tspan> \</text>
+    <text x="40" y="368">&#160;&#160;&#160;&#160;<tspan fill="#7cc4ff">adminer:5.4.1</tspan></text>
+    <text x="40" y="400" fill="#9a9a9a" font-size="13">...y otros 4 comandos para pararlo y borrarlo</text>
+  </g>
+
+  <rect x="504" y="58" width="432" height="356" rx="12" fill="#1e1e1e"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#e6e6e6">
+    <text x="520" y="90">services:</text>
+    <text x="520" y="114">&#160;&#160;<tspan fill="#7cc4ff">db</tspan>:</text>
+    <text x="520" y="138">&#160;&#160;&#160;&#160;image: <tspan fill="#7cc4ff">postgres:17-alpine</tspan></text>
+    <text x="520" y="162">&#160;&#160;&#160;&#160;<tspan fill="#f2c66d">env_file: .env</tspan></text>
+    <text x="520" y="186">&#160;&#160;&#160;&#160;volumes:</text>
+    <text x="520" y="210">&#160;&#160;&#160;&#160;&#160;&#160;- <tspan fill="#f0a35e">datos-pg:/var/lib/postgresql/data</tspan></text>
+    <text x="520" y="238">&#160;&#160;<tspan fill="#7cc4ff">adminer</tspan>:</text>
+    <text x="520" y="262">&#160;&#160;&#160;&#160;image: <tspan fill="#7cc4ff">adminer:5.4.1</tspan></text>
+    <text x="520" y="286">&#160;&#160;&#160;&#160;ports:</text>
+    <text x="520" y="310">&#160;&#160;&#160;&#160;&#160;&#160;- <tspan fill="#9fd8a0">"8081:8080"</tspan></text>
+    <text x="520" y="338"><tspan fill="#f0a35e">volumes</tspan>:</text>
+    <text x="520" y="362">&#160;&#160;<tspan fill="#f0a35e">datos-pg</tspan>:</text>
+    <text x="520" y="392" fill="#c39bd3" font-size="13"># la red la crea Compose sola</text>
+  </g>
+  <text x="480" y="432" text-anchor="middle" font-size="13" fill="#555">Arrancar: <tspan font-family="ui-monospace, Menlo, monospace" font-weight="700">docker compose up -d</tspan> · Parar y borrar: <tspan font-family="ui-monospace, Menlo, monospace" font-weight="700">docker compose down</tspan></text>
+</svg>
