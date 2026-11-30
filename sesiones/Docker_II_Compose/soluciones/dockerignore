@@ -1,0 +1,6 @@
+# Se guarda como .dockerignore junto al Dockerfile
+.env
+.git/
+.venv/
+__pycache__/
+datos/
