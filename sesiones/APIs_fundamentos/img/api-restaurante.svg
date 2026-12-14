@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ma" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="mg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="mr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+    <marker id="mb" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2f80c8"/></marker>
+    <marker id="mk" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="470" rx="18" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" fill="#1f1f1f" font-weight="700">Una API es como el camarero de un restaurante</text>
+  <rect x="40" y="66" width="220" height="92" rx="14" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2.5"/>
+  <text x="150" y="104" font-size="18" fill="#1f1f1f" font-weight="700" text-anchor="middle">Comensal</text>
+  <text x="150" y="130" font-size="13" fill="#444" text-anchor="middle">pide lo que hay en la carta</text>
+  <rect x="370" y="66" width="220" height="92" rx="14" fill="#fff4e6" stroke="#db7810" stroke-width="2.5"/>
+  <text x="480" y="104" font-size="18" fill="#1f1f1f" font-weight="700" text-anchor="middle">Camarero</text>
+  <text x="480" y="130" font-size="13" fill="#444" text-anchor="middle">lleva el pedido y trae el plato</text>
+  <rect x="700" y="66" width="220" height="92" rx="14" fill="#f6fbea" stroke="#8aa61f" stroke-width="2.5"/>
+  <text x="810" y="104" font-size="18" fill="#1f1f1f" font-weight="700" text-anchor="middle">Cocina</text>
+  <text x="810" y="130" font-size="13" fill="#444" text-anchor="middle">prepara el plato con lo que tiene</text>
+  <line x1="262" y1="92" x2="364" y2="92" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <text x="313" y="84" font-size="12" fill="#db7810" font-weight="700" text-anchor="middle">pedido</text>
+  <line x1="592" y1="92" x2="694" y2="92" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <text x="643" y="84" font-size="12" fill="#db7810" font-weight="700" text-anchor="middle">pedido</text>
+  <line x1="698" y1="134" x2="596" y2="134" stroke="#5c7212" stroke-width="2.5" marker-end="url(#mg)"/>
+  <text x="647" y="152" font-size="12" fill="#5c7212" font-weight="700" text-anchor="middle">plato</text>
+  <line x1="368" y1="134" x2="266" y2="134" stroke="#5c7212" stroke-width="2.5" marker-end="url(#mg)"/>
+  <text x="317" y="152" font-size="12" fill="#5c7212" font-weight="700" text-anchor="middle">plato</text>
+  <rect x="40" y="182" width="550" height="62" rx="10" fill="#fffaf2" stroke="#db7810" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="60" y="208" font-size="15" fill="#db7810" font-weight="700">La carta</text>
+  <text x="60" y="230" font-size="13" fill="#444">qué se puede pedir, cómo pedirlo y qué te van a traer</text>
+  <rect x="700" y="182" width="220" height="62" rx="10" fill="#f5f5f5" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="810" y="208" font-size="13" fill="#666" font-weight="700" text-anchor="middle">Lo que pasa en la cocina</text>
+  <text x="810" y="228" font-size="13" fill="#666" text-anchor="middle">no lo ve el comensal</text>
+  <text x="40" y="290" font-size="15" fill="#1f1f1f" font-weight="700">En una API</text>
+  <rect x="40" y="304" width="210" height="90" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="145" y="330" font-size="13" fill="#666" font-weight="700" text-anchor="middle">Comensal</text>
+  <text x="145" y="356" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">tu programa</text>
+  <text x="145" y="378" font-size="13" fill="#444" text-anchor="middle">el cliente</text>
+  <rect x="262" y="304" width="210" height="90" rx="12" fill="#fff4e6" stroke="#db7810" stroke-width="2"/>
+  <text x="367" y="330" font-size="13" fill="#666" font-weight="700" text-anchor="middle">Carta</text>
+  <text x="367" y="356" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">la documentación</text>
+  <text x="367" y="378" font-size="13" fill="#444" text-anchor="middle">el contrato</text>
+  <rect x="484" y="304" width="210" height="90" rx="12" fill="#fff4e6" stroke="#db7810" stroke-width="2"/>
+  <text x="589" y="330" font-size="13" fill="#666" font-weight="700" text-anchor="middle">Camarero</text>
+  <text x="589" y="356" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">la API</text>
+  <text x="589" y="378" font-size="13" fill="#444" text-anchor="middle">recibe y responde</text>
+  <rect x="706" y="304" width="210" height="90" rx="12" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="811" y="330" font-size="13" fill="#666" font-weight="700" text-anchor="middle">Cocina</text>
+  <text x="811" y="356" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">el servidor</text>
+  <text x="811" y="378" font-size="13" fill="#444" text-anchor="middle">y su base de datos</text>
+  <text x="480" y="440" font-size="16" fill="#5c7212" font-weight="700" text-anchor="middle">No necesitas saber cómo funciona la cocina: te basta con la carta.</text>
+</svg>

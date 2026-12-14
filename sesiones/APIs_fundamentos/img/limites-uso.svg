@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 466" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs><marker id="lm" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#555"/></marker></defs>
+  <rect width="960" height="466" rx="18" fill="#ffffff"/>
+  <text x="480" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#1f1f1f">Límites de uso: cuántas peticiones puedes hacer</text>
+  <rect x="24" y="70" width="300" height="300" rx="14" fill="#f5f5f5" stroke="#999" stroke-width="2"/>
+  <text x="42" y="100" font-size="16" font-weight="700" fill="#1f1f1f">Tu cupo: 60 peticiones</text>
+  <text x="42" y="120" font-size="13" fill="#555">por hora (sin token, en GitHub)</text>
+  <rect x="44" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="70" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="96" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="122" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="148" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="174" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="200" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="226" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="252" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="278" y="138" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="44" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="70" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="96" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="122" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="148" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="174" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="200" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="226" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="252" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="278" y="164" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="44" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="70" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="96" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="122" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="148" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="174" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="200" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="226" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="252" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="278" y="190" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="44" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="70" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="96" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="122" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="148" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="174" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="200" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="226" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="252" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="278" y="216" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="44" y="242" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="70" y="242" width="20" height="20" rx="4" fill="#ffffff" stroke="#bbb" stroke-width="1.5"/>
+  <rect x="96" y="242" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="122" y="242" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="148" y="242" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="174" y="242" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="200" y="242" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="226" y="242" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="252" y="242" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="278" y="242" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="44" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="70" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="96" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="122" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="148" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="174" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="200" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="226" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="252" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <rect x="278" y="268" width="20" height="20" rx="4" fill="#e8f3cc" stroke="#8aa61f" stroke-width="1.5"/>
+  <text x="42" y="316" font-size="13" fill="#1f1f1f"><tspan font-weight="700">42</tspan> gastadas · <tspan font-weight="700" fill="#5c7212">18</tspan> quedan</text>
+  <text x="42" y="338" font-size="12.5" fill="#555">Cada hora se rellena entero:</text>
+  <text x="42" y="356" font-size="12.5" fill="#555">la hora exacta va en X-RateLimit-Reset.</text>
+  <text x="350" y="96" font-size="13" font-weight="700" fill="#1f1f1f">Cada respuesta trae tu cupo en sus cabeceras: <tspan font-family="ui-monospace, Menlo, monospace" font-weight="400" font-size="12">X-RateLimit-Limit, -Remaining y -Reset</tspan></text>
+  <text x="350" y="137" font-size="13" font-weight="700" fill="#1f1f1f">Petición 1</text>
+  <line x1="452" y1="133" x2="500" y2="133" stroke="#555" stroke-width="2" marker-end="url(#lm)"/>
+  <rect x="510" y="112" width="426" height="42" rx="8" fill="#f6fbea" stroke="#8aa61f" stroke-width="1.8"/>
+  <text x="524" y="138" font-size="13" font-weight="700" fill="#5c7212" font-family="ui-monospace, Menlo, monospace">200 OK</text>
+  <text x="922" y="138" text-anchor="end" font-size="12" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">X-RateLimit-Remaining: 59</text>
+  <text x="350" y="189" font-size="13" font-weight="700" fill="#1f1f1f">Petición 2</text>
+  <line x1="452" y1="185" x2="500" y2="185" stroke="#555" stroke-width="2" marker-end="url(#lm)"/>
+  <rect x="510" y="164" width="426" height="42" rx="8" fill="#f6fbea" stroke="#8aa61f" stroke-width="1.8"/>
+  <text x="524" y="190" font-size="13" font-weight="700" fill="#5c7212" font-family="ui-monospace, Menlo, monospace">200 OK</text>
+  <text x="922" y="190" text-anchor="end" font-size="12" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">X-RateLimit-Remaining: 58</text>
+  <text x="380" y="230" font-size="20" fill="#999">...</text>
+  <text x="716" y="230" text-anchor="middle" font-size="20" fill="#999">...</text>
+  <text x="350" y="269" font-size="13" font-weight="700" fill="#1f1f1f">Petición 60</text>
+  <line x1="452" y1="265" x2="500" y2="265" stroke="#555" stroke-width="2" marker-end="url(#lm)"/>
+  <rect x="510" y="244" width="426" height="42" rx="8" fill="#f6fbea" stroke="#8aa61f" stroke-width="1.8"/>
+  <text x="524" y="270" font-size="13" font-weight="700" fill="#5c7212" font-family="ui-monospace, Menlo, monospace">200 OK</text>
+  <text x="922" y="270" text-anchor="end" font-size="12" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">X-RateLimit-Remaining: 0</text>
+  <text x="350" y="331" font-size="13" font-weight="700" fill="#1f1f1f">Petición 61</text>
+  <line x1="452" y1="327" x2="500" y2="327" stroke="#555" stroke-width="2" marker-end="url(#lm)"/>
+  <rect x="510" y="306" width="426" height="42" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="1.8"/>
+  <text x="524" y="332" font-size="13" font-weight="700" fill="#c0392b" font-family="ui-monospace, Menlo, monospace">429 Too Many Requests</text>
+  <text x="922" y="332" text-anchor="end" font-size="12" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">Retry-After: 1800</text>
+  <text x="510" y="366" font-size="12" fill="#555">Algunas API, como la de GitHub, responden 403 en lugar de 429.</text>
+  <rect x="24" y="388" width="912" height="62" rx="12" fill="#fff3e4" stroke="#db7810" stroke-width="1.5"/>
+  <text x="42" y="413" font-size="13" fill="#1f1f1f"><tspan font-weight="700" fill="#a65a08">Por qué hay límites:</tspan> para que nadie sature el servicio y para repartirlo. Con token, GitHub sube el cupo a 5000.</text>
+  <text x="42" y="434" font-size="13" fill="#1f1f1f"><tspan font-weight="700" fill="#a65a08">Si te pasas:</tspan> espera lo que diga Retry-After. Reintentar sin parar no sirve y puede hacer que te bloqueen.</text>
+</svg>

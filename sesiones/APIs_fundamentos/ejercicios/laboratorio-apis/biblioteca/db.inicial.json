@@ -1,0 +1,96 @@
+{
+  "autores": [
+    {
+      "id": 1,
+      "nombre": "Miguel de Cervantes",
+      "pais": "España"
+    },
+    {
+      "id": 2,
+      "nombre": "Gabriel García Márquez",
+      "pais": "Colombia"
+    },
+    {
+      "id": 3,
+      "nombre": "Federico García Lorca",
+      "pais": "España"
+    },
+    {
+      "id": 4,
+      "nombre": "Jorge Luis Borges",
+      "pais": "Argentina"
+    },
+    {
+      "id": 5,
+      "nombre": "Carmen Laforet",
+      "pais": "España"
+    }
+  ],
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Don Quijote de la Mancha",
+      "autorId": 1,
+      "anio": 1605,
+      "genero": "novela",
+      "disponible": true
+    },
+    {
+      "id": 2,
+      "titulo": "Novelas ejemplares",
+      "autorId": 1,
+      "anio": 1613,
+      "genero": "novela",
+      "disponible": true
+    },
+    {
+      "id": 3,
+      "titulo": "Cien años de soledad",
+      "autorId": 2,
+      "anio": 1967,
+      "genero": "novela",
+      "disponible": true
+    },
+    {
+      "id": 4,
+      "titulo": "El amor en los tiempos del cólera",
+      "autorId": 2,
+      "anio": 1985,
+      "genero": "novela",
+      "disponible": true
+    },
+    {
+      "id": 5,
+      "titulo": "La casa de Bernarda Alba",
+      "autorId": 3,
+      "anio": 1945,
+      "genero": "teatro",
+      "disponible": true
+    },
+    {
+      "id": 6,
+      "titulo": "Romancero gitano",
+      "autorId": 3,
+      "anio": 1928,
+      "genero": "poesía",
+      "disponible": true
+    },
+    {
+      "id": 7,
+      "titulo": "Ficciones",
+      "autorId": 4,
+      "anio": 1944,
+      "genero": "cuentos",
+      "disponible": true
+    },
+    {
+      "id": 8,
+      "titulo": "Nada",
+      "autorId": 5,
+      "anio": 1945,
+      "genero": "novela",
+      "disponible": true
+    }
+  ],
+  "mediciones": []
+}

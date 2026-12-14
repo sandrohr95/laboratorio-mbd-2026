@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ma" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="mg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="mr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+    <marker id="mb" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2f80c8"/></marker>
+    <marker id="mk" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="440" rx="18" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" fill="#1f1f1f" font-weight="700">API: un contrato entre dos programas</text>
+  <rect x="30" y="60" width="280" height="300" rx="14" fill="#f5f5f5" stroke="#999" stroke-width="2"/>
+  <text x="170" y="90" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">Una biblioteca</text>
+  <rect x="60" y="108" width="220" height="50" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+  <text x="170" y="128" font-size="12" fill="#666" text-anchor="middle">tu programa</text>
+  <text x="170" y="148" font-size="14" fill="#1f1f1f" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">math.sqrt(16)</text>
+  <rect x="60" y="222" width="220" height="46" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+  <text x="170" y="250" font-size="14" fill="#1f1f1f" font-weight="700" text-anchor="middle">el módulo math</text>
+  <line x1="125" y1="160" x2="125" y2="216" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <text x="117" y="194" font-size="12" fill="#db7810" font-weight="700" text-anchor="end">pide</text>
+  <line x1="175" y1="220" x2="175" y2="164" stroke="#5c7212" stroke-width="2.5" marker-end="url(#mg)"/>
+  <text x="183" y="194" font-size="12" fill="#5c7212" font-weight="700" font-family="ui-monospace, Menlo, monospace">4.0</text>
+  <text x="170" y="306" font-size="13" fill="#444" text-anchor="middle">Llamas a una función.</text>
+  <text x="170" y="326" font-size="13" fill="#444" text-anchor="middle">No sabes cómo calcula.</text>
+  <rect x="340" y="60" width="280" height="300" rx="14" fill="#f5f5f5" stroke="#999" stroke-width="2"/>
+  <text x="480" y="90" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">El sistema operativo</text>
+  <rect x="370" y="108" width="220" height="50" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+  <text x="480" y="128" font-size="12" fill="#666" text-anchor="middle">tu programa</text>
+  <text x="480" y="148" font-size="14" fill="#1f1f1f" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">open("notas.txt")</text>
+  <rect x="370" y="222" width="220" height="46" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+  <text x="480" y="250" font-size="14" fill="#1f1f1f" font-weight="700" text-anchor="middle">el sistema operativo</text>
+  <line x1="435" y1="160" x2="435" y2="216" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <text x="427" y="194" font-size="12" fill="#db7810" font-weight="700" text-anchor="end">pide</text>
+  <line x1="485" y1="220" x2="485" y2="164" stroke="#5c7212" stroke-width="2.5" marker-end="url(#mg)"/>
+  <text x="493" y="194" font-size="12" fill="#5c7212" font-weight="700" font-family="ui-monospace, Menlo, monospace">el contenido</text>
+  <text x="480" y="306" font-size="13" fill="#444" text-anchor="middle">Pides un archivo.</text>
+  <text x="480" y="326" font-size="13" fill="#444" text-anchor="middle">No sabes cómo se lee el disco.</text>
+  <rect x="650" y="60" width="280" height="300" rx="14" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2.5"/>
+  <text x="790" y="90" font-size="16" fill="#2f80c8" font-weight="700" text-anchor="middle">Una API web</text>
+  <rect x="680" y="108" width="220" height="50" rx="10" fill="#ffffff" stroke="#2f80c8" stroke-width="1.5"/>
+  <text x="790" y="128" font-size="12" fill="#666" text-anchor="middle">tu programa</text>
+  <text x="790" y="148" font-size="14" fill="#1f1f1f" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">GET /libros/1</text>
+  <rect x="680" y="222" width="220" height="46" rx="10" fill="#ffffff" stroke="#2f80c8" stroke-width="1.5"/>
+  <text x="790" y="250" font-size="14" fill="#1f1f1f" font-weight="700" text-anchor="middle">un servidor, por la red</text>
+  <line x1="745" y1="160" x2="745" y2="216" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <text x="737" y="194" font-size="12" fill="#db7810" font-weight="700" text-anchor="end">pide</text>
+  <line x1="795" y1="220" x2="795" y2="164" stroke="#5c7212" stroke-width="2.5" marker-end="url(#mg)"/>
+  <text x="803" y="194" font-size="12" fill="#5c7212" font-weight="700" font-family="ui-monospace, Menlo, monospace">{"id": 1, ...}</text>
+  <text x="790" y="306" font-size="13" fill="#444" text-anchor="middle">Pides un recurso por HTTP.</text>
+  <text x="790" y="326" font-size="13" fill="#444" text-anchor="middle">No sabes cómo está hecho el servidor.</text>
+  <rect x="30" y="376" width="900" height="46" rx="10" fill="#fffaf2" stroke="#db7810" stroke-width="2"/>
+  <text x="480" y="404" font-size="14" fill="#1f1f1f" font-weight="700" text-anchor="middle">En los tres casos, qué puedes pedir, cómo y qué recibes está fijado de antemano. Aquí: las APIs web.</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ma" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="mg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="mr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+    <marker id="mb" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2f80c8"/></marker>
+    <marker id="mk" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="500" rx="18" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" fill="#1f1f1f" font-weight="700">CRUD con HTTP: cada operación, su método</text>
+  <rect x="30" y="56" width="900" height="34" rx="8" fill="#eeeeee" stroke="#cccccc" stroke-width="1"/>
+  <text x="42" y="78" font-size="13" fill="#444" font-weight="700">Operación</text>
+  <text x="202" y="78" font-size="13" fill="#444" font-weight="700">Método y ruta</text>
+  <text x="432" y="78" font-size="13" fill="#444" font-weight="700">Cuerpo de la petición</text>
+  <text x="662" y="78" font-size="13" fill="#444" font-weight="700">Respuesta</text>
+  <text x="862" y="78" font-size="13" fill="#444" font-weight="700">En SQL</text>
+  <rect x="30" y="98" width="900" height="66" rx="8" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="42" y="136" font-size="14" fill="#1f1f1f" font-weight="700">Crear</text>
+  <rect x="200" y="118" width="66" height="24" rx="6" fill="#fff4e6" stroke="#db7810" stroke-width="1.5"/>
+  <text x="233" y="135" font-size="12" fill="#db7810" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">POST</text>
+  <text x="274" y="135" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros</text>
+  <text x="432" y="126" font-size="12.5" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">{"titulo": "El Aleph",</text>
+  <text x="432" y="146" font-size="12.5" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace" xml:space="preserve" style="white-space: pre"> "autorId": 4}</text>
+  <text x="662" y="126" font-size="12.5" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">201 Created</text>
+  <text x="662" y="146" font-size="12.5" fill="#444" font-family="ui-monospace, Menlo, monospace">Location: /libros/9</text>
+  <text x="862" y="136" font-size="13" fill="#2f80c8" font-weight="700" font-family="ui-monospace, Menlo, monospace">INSERT</text>
+  <rect x="30" y="172" width="900" height="66" rx="8" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="42" y="210" font-size="14" fill="#1f1f1f" font-weight="700">Leer</text>
+  <rect x="200" y="184" width="66" height="24" rx="6" fill="#f6fbea" stroke="#5c7212" stroke-width="1.5"/>
+  <text x="233" y="201" font-size="12" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">GET</text>
+  <text x="274" y="201" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros</text>
+  <rect x="200" y="210" width="66" height="24" rx="6" fill="#f6fbea" stroke="#5c7212" stroke-width="1.5"/>
+  <text x="233" y="227" font-size="12" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">GET</text>
+  <text x="274" y="227" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros/1</text>
+  <text x="432" y="208" font-size="12.5" fill="#999">(sin cuerpo)</text>
+  <text x="662" y="200" font-size="12.5" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">200 OK</text>
+  <text x="662" y="220" font-size="12.5" fill="#444" font-family="ui-monospace, Menlo, monospace">y los datos en JSON</text>
+  <text x="862" y="210" font-size="13" fill="#2f80c8" font-weight="700" font-family="ui-monospace, Menlo, monospace">SELECT</text>
+  <rect x="30" y="246" width="900" height="66" rx="8" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="42" y="284" font-size="14" fill="#1f1f1f" font-weight="700">Actualizar entero</text>
+  <rect x="200" y="266" width="66" height="24" rx="6" fill="#f3f8fd" stroke="#2f80c8" stroke-width="1.5"/>
+  <text x="233" y="283" font-size="12" fill="#2f80c8" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">PUT</text>
+  <text x="274" y="283" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros/1</text>
+  <text x="432" y="274" font-size="12.5" fill="#1f1f1f">el libro completo:</text>
+  <text x="432" y="294" font-size="12.5" fill="#1f1f1f">todos los campos</text>
+  <text x="662" y="283" font-size="12.5" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">200 OK</text>
+  <text x="862" y="284" font-size="13" fill="#2f80c8" font-weight="700" font-family="ui-monospace, Menlo, monospace">UPDATE</text>
+  <rect x="30" y="320" width="900" height="66" rx="8" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="42" y="358" font-size="14" fill="#1f1f1f" font-weight="700">Actualizar una parte</text>
+  <rect x="200" y="340" width="66" height="24" rx="6" fill="#f3eefa" stroke="#7a5aa6" stroke-width="1.5"/>
+  <text x="233" y="357" font-size="12" fill="#7a5aa6" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">PATCH</text>
+  <text x="274" y="357" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros/1</text>
+  <text x="432" y="356" font-size="12.5" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">{"disponible": false}</text>
+  <text x="662" y="357" font-size="12.5" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">200 OK</text>
+  <text x="862" y="358" font-size="13" fill="#2f80c8" font-weight="700" font-family="ui-monospace, Menlo, monospace">UPDATE</text>
+  <rect x="30" y="394" width="900" height="66" rx="8" fill="#ffffff" stroke="#dddddd" stroke-width="1"/>
+  <text x="42" y="432" font-size="14" fill="#1f1f1f" font-weight="700">Borrar</text>
+  <rect x="200" y="414" width="66" height="24" rx="6" fill="#fdeeee" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="233" y="431" font-size="12" fill="#c0392b" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">DELETE</text>
+  <text x="274" y="431" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros/1</text>
+  <text x="432" y="430" font-size="12.5" fill="#999">(sin cuerpo)</text>
+  <text x="662" y="422" font-size="12.5" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">200 OK o 204</text>
+  <text x="662" y="442" font-size="12.5" fill="#444" font-family="ui-monospace, Menlo, monospace">otra vez: 404</text>
+  <text x="862" y="432" font-size="13" fill="#2f80c8" font-weight="700" font-family="ui-monospace, Menlo, monospace">DELETE</text>
+  <text x="30" y="482" font-size="13" fill="#444">PUT sustituye el recurso entero (lo que no envíes se pierde); PATCH cambia solo los campos que envías.</text>
+</svg>

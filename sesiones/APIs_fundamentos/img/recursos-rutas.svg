@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ma" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="mg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="mr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+    <marker id="mb" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2f80c8"/></marker>
+    <marker id="mk" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="500" rx="18" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" fill="#1f1f1f" font-weight="700">Recursos y rutas: sustantivos en la ruta, el verbo lo pone el método</text>
+  <rect x="30" y="166" width="200" height="62" rx="12" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
+  <text x="130" y="192" font-size="14" fill="#1f1f1f" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">localhost:3000</text>
+  <text x="130" y="212" font-size="12" fill="#444" text-anchor="middle">la API de la biblioteca</text>
+  <rect x="290" y="90" width="210" height="62" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="395" y="116" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">/libros</text>
+  <text x="395" y="136" font-size="12" fill="#444" text-anchor="middle">colección: todos los libros</text>
+  <rect x="290" y="240" width="210" height="62" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="395" y="266" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">/autores</text>
+  <text x="395" y="286" font-size="12" fill="#444" text-anchor="middle">colección: todos los autores</text>
+  <path d="M232,190 C260,190 260,121 286,121" fill="none" stroke="#555" stroke-width="2" marker-end="url(#mk)"/>
+  <path d="M232,204 C260,204 260,271 286,271" fill="none" stroke="#555" stroke-width="2" marker-end="url(#mk)"/>
+  <rect x="560" y="52" width="370" height="50" rx="10" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="578" y="83" font-size="15" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros/1</text>
+  <text x="760" y="83" font-size="12" fill="#444">un elemento: el libro 1</text>
+  <path d="M502,121 C530,121 530,77 556,77" fill="none" stroke="#555" stroke-width="2" marker-end="url(#mk)"/>
+  <rect x="560" y="124" width="370" height="50" rx="10" fill="#f3eefa" stroke="#7a5aa6" stroke-width="2"/>
+  <text x="578" y="155" font-size="15" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros?autorId=2</text>
+  <text x="760" y="155" font-size="12" fill="#444">la colección, filtrada</text>
+  <path d="M502,121 C530,121 530,149 556,149" fill="none" stroke="#555" stroke-width="2" marker-end="url(#mk)"/>
+  <rect x="560" y="210" width="370" height="50" rx="10" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="578" y="241" font-size="15" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/autores/2</text>
+  <text x="760" y="241" font-size="12" fill="#444">un elemento: el autor 2</text>
+  <path d="M502,271 C530,271 530,235 556,235" fill="none" stroke="#555" stroke-width="2" marker-end="url(#mk)"/>
+  <rect x="560" y="282" width="370" height="50" rx="10" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="578" y="313" font-size="15" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/autores/2/libros</text>
+  <text x="760" y="313" font-size="12" fill="#444">anidada (en otras APIs)</text>
+  <path d="M502,271 C530,271 530,307 556,307" fill="none" stroke="#555" stroke-width="2" marker-end="url(#mk)"/>
+  <rect x="30" y="360" width="440" height="120" rx="12" fill="#f6fbea" stroke="#5c7212" stroke-width="2"/>
+  <text x="50" y="388" font-size="15" fill="#5c7212" font-weight="700">Así: un recurso y un método</text>
+  <text x="50" y="416" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">GET /libros</text>
+  <text x="50" y="438" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">POST /libros</text>
+  <text x="50" y="460" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">DELETE /libros/1</text>
+  <rect x="490" y="360" width="440" height="120" rx="12" fill="#fdeeee" stroke="#c0392b" stroke-width="2"/>
+  <text x="510" y="388" font-size="15" fill="#c0392b" font-weight="700">Así no: el verbo metido en la ruta</text>
+  <text x="510" y="416" font-size="14" fill="#c0392b" font-weight="700" font-family="ui-monospace, Menlo, monospace">GET /obtenerLibros</text>
+  <text x="510" y="438" font-size="14" fill="#c0392b" font-weight="700" font-family="ui-monospace, Menlo, monospace">POST /crearLibro</text>
+  <text x="510" y="460" font-size="14" fill="#c0392b" font-weight="700" font-family="ui-monospace, Menlo, monospace">GET /borrarLibro?id=1</text>
+  <text x="910" y="460" font-size="22" fill="#c0392b" font-weight="700" text-anchor="end">✗</text>
+</svg>

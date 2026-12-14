@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 492" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="pa" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#a65a08"/></marker>
+    <marker id="pg" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#5c7212"/></marker>
+    <marker id="pb" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#2f80c8"/></marker>
+    <marker id="px" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="492" rx="18" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#1f1f1f">Práctica guiada: del mundo a tu API</text>
+
+  <!-- Internet -->
+  <rect x="24" y="52" width="912" height="96" rx="14" fill="#fbfbfb" stroke="#999" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="916" y="78" text-anchor="end" font-size="15" font-weight="700" fill="#555">Internet</text>
+  <rect x="44" y="70" width="340" height="62" rx="10" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="60" y="94" font-size="15" font-weight="700" fill="#1f1f1f">Open-Meteo <tspan font-size="12.5" font-weight="400" fill="#555">· API pública, sin clave</tspan></text>
+  <text x="60" y="117" font-size="12" fill="#2f80c8" font-family="ui-monospace, Menlo, monospace">https://api.open-meteo.com/v1/forecast</text>
+  <text x="916" y="104" text-anchor="end" font-size="12.5" fill="#555">El tiempo de cualquier lugar del mundo,</text>
+  <text x="916" y="122" text-anchor="end" font-size="12.5" fill="#555">sin registrarse.</text>
+
+  <!-- Tu ordenador -->
+  <rect x="24" y="168" width="912" height="308" rx="14" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="916" y="192" text-anchor="end" font-size="15" font-weight="700" fill="#2f80c8">Tu ordenador</text>
+
+  <!-- paso 1 -->
+  <line x1="110" y1="226" x2="110" y2="136" stroke="#a65a08" stroke-width="2.2" marker-end="url(#pa)"/>
+  <line x1="150" y1="138" x2="150" y2="224" stroke="#2f80c8" stroke-width="2.2" marker-end="url(#pb)"/>
+  <circle cx="176" cy="186" r="10" fill="#a65a08"/>
+  <text x="176" y="190" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+  <text x="194" y="184" font-size="12" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">GET /v1/forecast?latitude=...&amp;current=...</text>
+  <text x="194" y="204" font-size="12" fill="#2f80c8">← el tiempo actual de esa ciudad, en JSON</text>
+
+  <!-- script -->
+  <rect x="44" y="230" width="260" height="128" rx="10" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+  <text x="58" y="254" font-size="13" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">practica/tiempo_ciudades.py</text>
+  <text x="58" y="276" font-size="12.5" fill="#444">Tu script, para tres ciudades:</text>
+  <g font-size="12" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">
+    <text x="58" y="298">Málaga     36.72, -4.42</text>
+    <text x="58" y="318">Madrid     40.42, -3.70</text>
+    <text x="58" y="338">Barcelona  41.39,  2.17</text>
+  </g>
+
+  <!-- comprobador -->
+  <rect x="44" y="376" width="260" height="70" rx="10" fill="#f5f5f5" stroke="#999" stroke-width="2"/>
+  <text x="58" y="400" font-size="12.5" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">practica/comprobar_practica.py</text>
+  <text x="58" y="420" font-size="12.5" fill="#444">pregunta a tu API y revisa</text>
+  <text x="58" y="437" font-size="12.5" fill="#444">lo que ha guardado el script</text>
+
+  <!-- Docker -->
+  <rect x="572" y="210" width="344" height="250" rx="12" fill="#f6fbea" stroke="#8aa61f" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="590" y="232" font-size="13" font-weight="700" fill="#5c7212">Docker · laboratorio-apis</text>
+  <rect x="590" y="244" width="308" height="94" rx="10" fill="#ffffff" stroke="#8aa61f" stroke-width="2"/>
+  <text x="606" y="272" font-size="14" font-weight="700" fill="#1f1f1f">Tu API: biblioteca <tspan font-size="12.5" font-weight="400" fill="#555">(json-server)</tspan></text>
+  <text x="606" y="296" font-size="12" fill="#5c7212" font-family="ui-monospace, Menlo, monospace">http://localhost:3000</text>
+  <text x="606" y="318" font-size="12" fill="#555" font-family="ui-monospace, Menlo, monospace">/libros  /autores  /mediciones</text>
+  <line x1="744" y1="338" x2="744" y2="370" stroke="#5c7212" stroke-width="2" marker-end="url(#pg)"/>
+  <text x="754" y="359" font-size="12" fill="#5c7212">lo guarda en</text>
+  <rect x="590" y="374" width="308" height="66" rx="10" fill="#ffffff" stroke="#8aa61f" stroke-width="1.5"/>
+  <text x="606" y="398" font-size="12.5" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">biblioteca/datos/db.json</text>
+  <text x="606" y="420" font-size="11.5" fill="#444" font-family="ui-monospace, Menlo, monospace">"mediciones": [{...}, {...}, {...}]</text>
+
+  <!-- paso 2 -->
+  <line x1="306" y1="264" x2="586" y2="264" stroke="#a65a08" stroke-width="2.2" marker-end="url(#pa)"/>
+  <circle cx="328" cy="250" r="10" fill="#a65a08"/>
+  <text x="328" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+  <text x="344" y="255" font-size="12" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">POST /mediciones</text>
+  <text x="318" y="281" font-size="11" fill="#444" font-family="ui-monospace, Menlo, monospace">{"ciudad": "Málaga", "temperatura": ...}</text>
+
+  <!-- paso 3 -->
+  <line x1="306" y1="308" x2="586" y2="308" stroke="#a65a08" stroke-width="2.2" marker-end="url(#pa)"/>
+  <circle cx="328" cy="294" r="10" fill="#a65a08"/>
+  <text x="328" y="298" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+  <text x="344" y="299" font-size="12" font-weight="700" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">GET /mediciones?ciudad=Málaga</text>
+  <line x1="586" y1="326" x2="310" y2="326" stroke="#5c7212" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#pg)"/>
+  <text x="318" y="344" font-size="12" fill="#5c7212">las mediciones de Málaga, en JSON</text>
+
+  <!-- paso 4 -->
+  <line x1="306" y1="414" x2="586" y2="410" stroke="#555" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#px)"/>
+  <circle cx="330" cy="396" r="10" fill="#555"/>
+  <text x="330" y="400" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text>
+  <text x="346" y="400" font-size="12" fill="#1f1f1f">comprueba</text>
+</svg>

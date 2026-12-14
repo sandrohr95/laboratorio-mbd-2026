@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect width="960" height="560" rx="18" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#1f1f1f">Quiero el nombre y la especie del personaje 1</text>
+  <text x="480" y="56" text-anchor="middle" font-size="13" fill="#555">La API de Rick and Morty ofrece los mismos datos por REST y por GraphQL</text>
+
+  <!-- REST -->
+  <rect x="24" y="72" width="444" height="470" rx="14" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="42" y="102" font-size="18" font-weight="700" fill="#5c7212">REST <tspan font-size="14" font-weight="400" fill="#444">· una ruta por recurso</tspan></text>
+  <rect x="42" y="116" width="408" height="34" rx="8" fill="#ffffff" stroke="#8aa61f" stroke-width="1.5"/>
+  <text x="54" y="138" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#1f1f1f">GET https://rickandmortyapi.com/api/character/1</text>
+  <text x="42" y="176" font-size="13" font-weight="700" fill="#1f1f1f">Respuesta: siempre todos los campos</text>
+  <rect x="42" y="186" width="408" height="262" rx="8" fill="#ffffff" stroke="#ccc" stroke-width="1.5"/>
+  <text x="56.0" y="206" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">{</text>
+  <text x="70.4" y="223" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"id": 1,</text>
+  <rect x="50" y="227" width="392" height="18" rx="4" fill="#e8f3cc"/>
+  <text x="70.4" y="240" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">"name": "Rick Sanchez",</text>
+  <text x="70.4" y="257" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"status": "Alive",</text>
+  <rect x="50" y="261" width="392" height="18" rx="4" fill="#e8f3cc"/>
+  <text x="70.4" y="274" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">"species": "Human",</text>
+  <text x="70.4" y="291" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"type": "",</text>
+  <text x="70.4" y="308" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"gender": "Male",</text>
+  <text x="70.4" y="325" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"origin": {"name": "Earth (C-137)", ...},</text>
+  <text x="70.4" y="342" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"location": {"name": "Citadel of Ricks", ...},</text>
+  <text x="70.4" y="359" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"image": "https://.../avatar/1.jpeg",</text>
+  <text x="70.4" y="376" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"episode": [ ...51 direcciones... ],</text>
+  <text x="70.4" y="393" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"url": "https://.../api/character/1",</text>
+  <text x="70.4" y="410" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8a8a8a">"created": "2017-11-04T18:48:46.250Z"</text>
+  <text x="56.0" y="427" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">}</text>
+  <text x="440" y="240" text-anchor="end" font-size="11.5" font-weight="700" fill="#5c7212">lo que querías</text>
+  <text x="440" y="274" text-anchor="end" font-size="11.5" font-weight="700" fill="#5c7212">lo que querías</text>
+  <text x="42" y="476" font-size="13" fill="#1f1f1f">Llegan <tspan font-weight="700">todos</tspan> los campos, aunque solo quieras dos.</text>
+  <text x="42" y="496" font-size="13" fill="#1f1f1f">Y si quieres los títulos de sus episodios, tienes que</text>
+  <text x="42" y="516" font-size="13" fill="#1f1f1f">hacer <tspan font-weight="700">más peticiones</tspan>: una por episodio.</text>
+
+  <!-- GraphQL -->
+  <rect x="492" y="72" width="444" height="470" rx="14" fill="#f6effa" stroke="#8e5ea2" stroke-width="2"/>
+  <text x="510" y="102" font-size="18" font-weight="700" fill="#6c3483">GraphQL <tspan font-size="14" font-weight="400" fill="#444">· una sola ruta para todo</tspan></text>
+  <rect x="510" y="116" width="408" height="34" rx="8" fill="#ffffff" stroke="#8e5ea2" stroke-width="1.5"/>
+  <text x="522" y="138" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#1f1f1f">POST https://rickandmortyapi.com/graphql</text>
+  <text x="510" y="176" font-size="13" font-weight="700" fill="#1f1f1f">En el cuerpo, la pregunta: qué campos quieres</text>
+  <rect x="510" y="186" width="408" height="112" rx="8" fill="#ffffff" stroke="#ccc" stroke-width="1.5"/>
+  <text x="524.0" y="206" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">{</text>
+  <text x="538.4" y="223" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">character(id: 1) {</text>
+  <text x="552.8" y="240" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6c3483">name</text>
+  <text x="552.8" y="257" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6c3483">species</text>
+  <text x="538.4" y="274" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">}</text>
+  <text x="524.0" y="291" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">}</text>
+  <text x="510" y="326" font-size="13" font-weight="700" fill="#1f1f1f">Respuesta: justo eso, con la misma forma</text>
+  <rect x="510" y="336" width="408" height="146" rx="8" fill="#ffffff" stroke="#ccc" stroke-width="1.5"/>
+  <text x="524.0" y="356" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">{</text>
+  <text x="538.4" y="373" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">"data": {</text>
+  <text x="552.8" y="390" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">"character": {</text>
+  <text x="567.2" y="407" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6c3483">"name": "Rick Sanchez",</text>
+  <text x="567.2" y="424" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6c3483">"species": "Human"</text>
+  <text x="552.8" y="441" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">}</text>
+  <text x="538.4" y="458" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">}</text>
+  <text x="524.0" y="475" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#1f1f1f">}</text>
+  <text x="510" y="506" font-size="13" fill="#1f1f1f">Llega <tspan font-weight="700">justo lo que pides</tspan>, en una sola petición.</text>
+  <text x="510" y="526" font-size="13" fill="#1f1f1f">A cambio, la API es más compleja de construir.</text>
+</svg>

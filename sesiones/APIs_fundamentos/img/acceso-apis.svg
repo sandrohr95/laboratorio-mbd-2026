@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="aa" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="470" rx="18" fill="#ffffff"/>
+
+  <text x="480" y="36" text-anchor="middle" font-size="19" font-weight="700" fill="#1f1f1f">¿Quién puede usar una API?</text>
+
+  <!-- eje abierto / cerrado -->
+  <line x1="60" y1="62" x2="900" y2="62" stroke="#555" stroke-width="2" marker-end="url(#aa)"/>
+  <line x1="900" y1="62" x2="60" y2="62" stroke="#555" stroke-width="2" marker-end="url(#aa)"/>
+  <rect x="380" y="52" width="200" height="20" fill="#ffffff"/>
+  <text x="480" y="67" text-anchor="middle" font-size="13" fill="#555">quién tiene acceso</text>
+  <text x="60" y="86" font-size="12.5" font-weight="700" fill="#5c7212">más abierta</text>
+  <text x="900" y="86" text-anchor="end" font-size="12.5" font-weight="700" fill="#2f80c8">más cerrada</text>
+
+  <!-- públicas -->
+  <rect x="24" y="100" width="292" height="300" rx="14" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="42" y="132" font-size="18" font-weight="700" fill="#5c7212">Públicas o abiertas</text>
+  <text x="42" y="162" font-size="13" font-weight="700" fill="#1f1f1f">Quién</text>
+  <text x="42" y="181" font-size="13" fill="#444">Cualquiera. A veces hay que</text>
+  <text x="42" y="198" font-size="13" fill="#444">registrarse para tener una clave.</text>
+  <text x="42" y="228" font-size="13" font-weight="700" fill="#1f1f1f">Ejemplos</text>
+  <text x="42" y="247" font-size="13" fill="#444">· Open-Meteo: el tiempo</text>
+  <text x="42" y="265" font-size="13" fill="#444">· Los datos abiertos de</text>
+  <text x="54" y="282" font-size="13" fill="#444">una administración</text>
+  <text x="42" y="300" font-size="13" fill="#444">· La API de GitHub</text>
+  <text x="42" y="330" font-size="13" font-weight="700" fill="#1f1f1f">Para qué</text>
+  <text x="42" y="349" font-size="13" fill="#444">Que otros construyan cosas</text>
+  <text x="42" y="366" font-size="13" fill="#444">con tus datos o tus servicios.</text>
+
+  <!-- socios -->
+  <rect x="334" y="100" width="292" height="300" rx="14" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+  <text x="352" y="132" font-size="18" font-weight="700" fill="#a65a08">De socios (<tspan font-style="italic">partners</tspan>)</text>
+  <text x="352" y="162" font-size="13" font-weight="700" fill="#1f1f1f">Quién</text>
+  <text x="352" y="181" font-size="13" fill="#444">Empresas con un contrato</text>
+  <text x="352" y="198" font-size="13" fill="#444">o un acuerdo entre ellas.</text>
+  <text x="352" y="228" font-size="13" font-weight="700" fill="#1f1f1f">Ejemplos</text>
+  <text x="352" y="247" font-size="13" fill="#444">· Una aerolínea y la web de</text>
+  <text x="364" y="264" font-size="13" fill="#444">viajes que vende sus vuelos</text>
+  <text x="352" y="282" font-size="13" fill="#444">· Un banco y una app de finanzas</text>
+  <text x="364" y="299" font-size="13" fill="#444">(la banca abierta)</text>
+  <text x="352" y="330" font-size="13" font-weight="700" fill="#1f1f1f">Para qué</text>
+  <text x="352" y="349" font-size="13" fill="#444">Integrar dos negocios, con</text>
+  <text x="352" y="366" font-size="13" fill="#444">permisos y condiciones.</text>
+
+  <!-- privadas -->
+  <rect x="644" y="100" width="292" height="300" rx="14" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="662" y="132" font-size="18" font-weight="700" fill="#2f80c8">Privadas o internas</text>
+  <text x="662" y="162" font-size="13" font-weight="700" fill="#1f1f1f">Quién</text>
+  <text x="662" y="181" font-size="13" fill="#444">Solo los programas de una</text>
+  <text x="662" y="198" font-size="13" fill="#444">misma organización.</text>
+  <text x="662" y="228" font-size="13" font-weight="700" fill="#1f1f1f">Ejemplos</text>
+  <text x="662" y="247" font-size="13" fill="#444">· El servicio de pedidos pregunta</text>
+  <text x="674" y="264" font-size="13" fill="#444">al de inventario si hay stock</text>
+  <text x="662" y="282" font-size="13" fill="#444">· La app móvil de una empresa</text>
+  <text x="674" y="299" font-size="13" fill="#444">habla con su propio servidor</text>
+  <text x="662" y="330" font-size="13" font-weight="700" fill="#1f1f1f">Para qué</text>
+  <text x="662" y="349" font-size="13" fill="#444">Dividir un sistema grande en</text>
+  <text x="662" y="366" font-size="13" fill="#444">piezas que se comunican.</text>
+
+  <text x="480" y="436" text-anchor="middle" font-size="14" fill="#1f1f1f">La tecnología es la misma en las tres (HTTP, JSON...).</text>
+  <text x="480" y="456" text-anchor="middle" font-size="14" font-weight="700" fill="#1f1f1f">Lo que cambia es quién tiene acceso y con qué condiciones.</text>
+</svg>

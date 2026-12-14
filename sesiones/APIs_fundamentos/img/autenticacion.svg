@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="au" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="516" rx="18" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#1f1f1f">¿Cómo sabe una API quién le pregunta?</text>
+  <line x1="200" y1="56" x2="760" y2="56" stroke="#555" stroke-width="2" marker-end="url(#au)"/>
+  <rect x="400" y="46" width="160" height="20" fill="#ffffff"/>
+  <text x="480" y="61" text-anchor="middle" font-size="13" fill="#555">más control</text>
+
+  <!-- sin autenticación -->
+  <rect x="24" y="76" width="292" height="290" rx="14" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="42" y="106" font-size="17" font-weight="700" fill="#5c7212">Sin autenticación</text>
+  <rect x="42" y="120" width="256" height="62" rx="8" fill="#ffffff" stroke="#ccc" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#1f1f1f">
+    <text x="52" y="144" font-weight="700">GET api.open-meteo.com/v1/forecast</text>
+    <text x="52" y="164">?latitude=36.72&amp;longitude=-4.42</text>
+  </g>
+  <g font-size="13" fill="#444">
+    <text x="42" y="214" font-weight="700" fill="#1f1f1f">Cualquiera puede preguntar.</text>
+    <text x="42" y="236">Datos públicos. Aun así, la API</text>
+    <text x="42" y="254">limita cuántas peticiones haces</text>
+    <text x="42" y="272">desde tu conexión.</text>
+    <text x="42" y="330" font-size="12.5"><tspan font-weight="700">Ejemplos:</tspan> Open-Meteo, la API</text>
+    <text x="42" y="348" font-size="12.5">de Rick and Morty.</text>
+  </g>
+
+  <!-- API key -->
+  <rect x="334" y="76" width="292" height="290" rx="14" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+  <text x="352" y="106" font-size="17" font-weight="700" fill="#a65a08">API key (clave de API)</text>
+  <rect x="352" y="120" width="256" height="82" rx="8" fill="#ffffff" stroke="#ccc" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#1f1f1f">
+    <text x="362" y="144" font-weight="700">GET /datos?api_key=a1b2c3d4</text>
+    <text x="362" y="190" font-weight="700" fill="#a65a08">X-API-Key: a1b2c3d4</text>
+  </g>
+  <text x="362" y="166" font-size="11.5" fill="#777">o, mejor, en una cabecera:</text>
+  <g font-size="13" fill="#444">
+    <text x="352" y="234" font-weight="700" fill="#1f1f1f">Identifica al programa que llama.</text>
+    <text x="352" y="256">Se consigue registrándose.</text>
+    <text x="352" y="274">Sirve para contar el uso,</text>
+    <text x="352" y="292">limitarlo y, a veces, cobrarlo.</text>
+    <text x="352" y="330" font-size="12.5"><tspan font-weight="700">Ejemplos:</tspan> AEMET OpenData,</text>
+    <text x="352" y="348" font-size="12.5">Google Maps.</text>
+  </g>
+
+  <!-- token -->
+  <rect x="644" y="76" width="292" height="290" rx="14" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="662" y="106" font-size="17" font-weight="700" fill="#2f80c8">Token (Bearer)</text>
+  <rect x="662" y="120" width="256" height="62" rx="8" fill="#ffffff" stroke="#ccc" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#1f1f1f">
+    <text x="672" y="144" font-weight="700">GET /user</text>
+    <text x="672" y="164" font-weight="700" fill="#2f80c8">Authorization: Bearer eyJhbGc...</text>
+  </g>
+  <g font-size="13" fill="#444">
+    <text x="662" y="214" font-weight="700" fill="#1f1f1f">Identifica a una persona o a una</text>
+    <text x="662" y="232" font-weight="700" fill="#1f1f1f">aplicación, con unos permisos.</text>
+    <text x="662" y="254">Caduca y se renueva. Se obtiene</text>
+    <text x="662" y="272">al iniciar sesión o con OAuth</text>
+    <text x="662" y="290">(«Entrar con Google»).</text>
+    <text x="662" y="330" font-size="12.5"><tspan font-weight="700">Ejemplos:</tspan> GitHub, modelos de IA,</text>
+    <text x="662" y="348" font-size="12.5">la mayoría de las API de empresas.</text>
+  </g>
+
+  <!-- 401 / 403 -->
+  <rect x="24" y="384" width="448" height="70" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+  <text x="42" y="412" font-size="15" font-weight="700" fill="#c0392b" font-family="ui-monospace, Menlo, monospace">401 Unauthorized</text>
+  <text x="42" y="436" font-size="13" fill="#1f1f1f">«No sé quién eres»: falta la clave o el token, o no vale.</text>
+  <rect x="488" y="384" width="448" height="70" rx="12" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+  <text x="506" y="412" font-size="15" font-weight="700" fill="#a65a08" font-family="ui-monospace, Menlo, monospace">403 Forbidden</text>
+  <text x="506" y="436" font-size="13" fill="#1f1f1f">«Sé quién eres, pero no tienes permiso para esto».</text>
+
+  <text x="480" y="490" text-anchor="middle" font-size="14" font-weight="700" fill="#1f1f1f">Una clave o un token es una contraseña: en el .env, nunca en el código ni en Git.</text>
+</svg>

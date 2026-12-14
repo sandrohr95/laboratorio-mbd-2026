@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ma" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="mg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="mr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+    <marker id="mb" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2f80c8"/></marker>
+    <marker id="mk" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="520" rx="18" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" fill="#1f1f1f" font-weight="700">El viaje de una petición</text>
+  <text x="30" y="66" font-size="14" fill="#444" font-weight="700">Por Internet</text>
+  <rect x="30" y="120" width="180" height="70" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="120" y="150" font-size="15" fill="#1f1f1f" font-weight="700" text-anchor="middle">Tu programa</text>
+  <text x="120" y="172" font-size="12" fill="#444" text-anchor="middle">el cliente</text>
+  <rect x="300" y="78" width="200" height="62" rx="12" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
+  <text x="400" y="104" font-size="15" fill="#1f1f1f" font-weight="700" text-anchor="middle">DNS</text>
+  <text x="400" y="124" font-size="12" fill="#444" text-anchor="middle">la guía de teléfonos</text>
+  <path d="M212,130 L296,104" fill="none" stroke="#db7810" stroke-width="2.2" marker-end="url(#ma)"/>
+  <text x="150" y="98" font-size="12" fill="#db7810" font-weight="700">1. ¿IP de api.open-meteo.com?</text>
+  <path d="M296,128 L214,154" fill="none" stroke="#5c7212" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#mg)"/>
+  <text x="232" y="176" font-size="12" fill="#5c7212" font-weight="700" font-family="ui-monospace, Menlo, monospace">2. 188.40.99.226</text>
+  <rect x="560" y="66" width="370" height="200" rx="14" fill="#fbfbfb" stroke="#555" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="578" y="90" font-size="14" fill="#444" font-weight="700">La máquina 188.40.99.226</text>
+  <rect x="590" y="108" width="150" height="56" rx="8" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+  <text x="665" y="132" font-size="13" fill="#666" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">puerto 22</text>
+  <text x="665" y="152" font-size="12" fill="#666" text-anchor="middle">otro programa</text>
+  <rect x="760" y="108" width="150" height="56" rx="8" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+  <text x="835" y="132" font-size="13" fill="#666" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">puerto 5432</text>
+  <text x="835" y="152" font-size="12" fill="#666" text-anchor="middle">otro programa</text>
+  <rect x="640" y="186" width="270" height="64" rx="10" fill="#f6fbea" stroke="#8aa61f" stroke-width="2.5"/>
+  <text x="775" y="212" font-size="14" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">puerto 443</text>
+  <text x="775" y="234" font-size="13" fill="#1f1f1f" font-weight="700" text-anchor="middle">el servidor de la API</text>
+  <path d="M212,176 C380,240 500,226 634,214" fill="none" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <text x="552" y="196" font-size="12" fill="#db7810" font-weight="700" text-anchor="end" font-family="ui-monospace, Menlo, monospace">3. petición a 188.40.99.226:443</text>
+  <path d="M640,238 C500,270 330,262 170,196" fill="none" stroke="#5c7212" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#mg)"/>
+  <text x="420" y="284" font-size="12" fill="#5c7212" font-weight="700" text-anchor="middle">4. respuesta, por el mismo camino</text>
+  <text x="560" y="290" font-size="13" fill="#1f1f1f" font-weight="700">La IP lleva a la máquina; el puerto, al programa.</text>
+  <rect x="30" y="316" width="900" height="186" rx="14" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="50" y="342" font-size="14" fill="#2f80c8" font-weight="700">En tu ordenador (localhost)</text>
+  <rect x="60" y="368" width="180" height="70" rx="12" fill="#ffffff" stroke="#2f80c8" stroke-width="2"/>
+  <text x="150" y="398" font-size="15" fill="#1f1f1f" font-weight="700" text-anchor="middle">Tu programa</text>
+  <text x="150" y="420" font-size="12" fill="#444" text-anchor="middle">curl, Python...</text>
+  <line x1="244" y1="403" x2="404" y2="403" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <text x="324" y="393" font-size="12" fill="#db7810" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">localhost:3000</text>
+  <rect x="410" y="362" width="200" height="82" rx="12" fill="#ffffff" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="510" y="390" font-size="15" fill="#1f1f1f" font-weight="700" text-anchor="middle">Docker</text>
+  <text x="510" y="410" font-size="12" fill="#444" text-anchor="middle">puerto publicado</text>
+  <text x="510" y="428" font-size="12" fill="#db7810" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3000 → 3000</text>
+  <line x1="614" y1="403" x2="694" y2="403" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <rect x="700" y="362" width="210" height="82" rx="12" fill="#f6fbea" stroke="#8aa61f" stroke-width="2.5"/>
+  <text x="805" y="390" font-size="15" fill="#1f1f1f" font-weight="700" text-anchor="middle">contenedor</text>
+  <text x="805" y="410" font-size="13" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">biblioteca</text>
+  <text x="805" y="428" font-size="12" fill="#444" text-anchor="middle">escucha en el 3000</text>
+  <text x="480" y="480" font-size="13" fill="#444" text-anchor="middle">localhost es 127.0.0.1, tu propia máquina: no hace falta DNS de Internet ni salir a la red.</text>
+</svg>

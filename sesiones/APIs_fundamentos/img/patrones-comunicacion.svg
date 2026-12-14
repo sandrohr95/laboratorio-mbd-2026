@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 712" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs><marker id="mg" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#5c7212"/></marker><marker id="mo" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#a65a08"/></marker><marker id="mp" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#6c3483"/></marker><marker id="mb" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#2f80c8"/></marker><marker id="mx" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#555"/></marker></defs>
+  <rect width="960" height="712" rx="18" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#1f1f1f">¿Quién empieza la conversación?</text>
+  <text x="480" y="56" text-anchor="middle" font-size="13" fill="#555">Cuatro formas de comunicarse con una API</text>
+  <rect x="24" y="72" width="444" height="272" rx="14" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="42" y="100" font-size="16" font-weight="700" fill="#5c7212">Petición y respuesta</text>
+  <rect x="48" y="114" width="132" height="30" rx="8" fill="#ffffff" stroke="#8aa61f" stroke-width="1.8"/>
+  <text x="114" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1f1f">Cliente</text>
+  <line x1="114" y1="144" x2="114" y2="294" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="312" y="114" width="132" height="30" rx="8" fill="#ffffff" stroke="#8aa61f" stroke-width="1.8"/>
+  <text x="378" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1f1f">Servidor</text>
+  <line x1="378" y1="144" x2="378" y2="294" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="42" y="316" font-size="12.5" fill="#444">El cliente pregunta y espera; el servidor contesta.</text>
+  <text x="42" y="334" font-size="12.5" fill="#444">Es lo más habitual: REST, GraphQL, SOAP...</text>
+  <line x1="118" y1="184" x2="376" y2="184" stroke="#5c7212" stroke-width="2.2" marker-end="url(#mg)"/>
+  <text x="246" y="178" text-anchor="middle" font-size="12"  fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">GET /libros/8</text>
+  <line x1="374" y1="240" x2="116" y2="240" stroke="#5c7212" stroke-width="2.2" marker-end="url(#mg)"/>
+  <text x="246" y="234" text-anchor="middle" font-size="12"  fill="#1f1f1f">200 OK + el libro en JSON</text>
+  <rect x="492" y="72" width="444" height="272" rx="14" fill="#fff3e4" stroke="#db7810" stroke-width="2"/>
+  <text x="510" y="100" font-size="16" font-weight="700" fill="#a65a08">Sondeo (polling)</text>
+  <rect x="516" y="114" width="132" height="30" rx="8" fill="#ffffff" stroke="#db7810" stroke-width="1.8"/>
+  <text x="582" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1f1f">Cliente</text>
+  <line x1="582" y1="144" x2="582" y2="294" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="780" y="114" width="132" height="30" rx="8" fill="#ffffff" stroke="#db7810" stroke-width="1.8"/>
+  <text x="846" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1f1f">Servidor</text>
+  <line x1="846" y1="144" x2="846" y2="294" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="510" y="316" font-size="12.5" fill="#444">El cliente pregunta cada cierto tiempo. Sencillo,</text>
+  <text x="510" y="334" font-size="12.5" fill="#444">pero casi todas las respuestas son «no»: se gastan peticiones.</text>
+  <line x1="586" y1="172" x2="844" y2="172" stroke="#a65a08" stroke-width="2.2" marker-end="url(#mo)"/>
+  <text x="714" y="166" text-anchor="middle" font-size="12"  fill="#1f1f1f">¿Hay algo nuevo?</text>
+  <line x1="842" y1="192" x2="584" y2="192" stroke="#a65a08" stroke-width="2.2" marker-end="url(#mo)"/>
+  <text x="714" y="186" text-anchor="middle" font-size="12"  fill="#1f1f1f">No</text>
+  <line x1="586" y1="218" x2="844" y2="218" stroke="#a65a08" stroke-width="2.2" marker-end="url(#mo)"/>
+  <text x="714" y="212" text-anchor="middle" font-size="12"  fill="#1f1f1f">¿Hay algo nuevo?</text>
+  <line x1="842" y1="238" x2="584" y2="238" stroke="#a65a08" stroke-width="2.2" marker-end="url(#mo)"/>
+  <text x="714" y="232" text-anchor="middle" font-size="12"  fill="#1f1f1f">No</text>
+  <line x1="586" y1="264" x2="844" y2="264" stroke="#a65a08" stroke-width="2.2" marker-end="url(#mo)"/>
+  <text x="714" y="258" text-anchor="middle" font-size="12"  fill="#1f1f1f">¿Hay algo nuevo?</text>
+  <line x1="842" y1="284" x2="584" y2="284" stroke="#a65a08" stroke-width="2.2" marker-end="url(#mo)"/>
+  <text x="714" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#1f1f1f">Sí: tu pedido ha salido</text>
+  <text x="572" y="222" text-anchor="end" font-size="11" fill="#a65a08" transform="rotate(-90 572 222)">cada 10 s</text>
+  <rect x="24" y="358" width="444" height="272" rx="14" fill="#f6effa" stroke="#8e5ea2" stroke-width="2"/>
+  <text x="42" y="386" font-size="16" font-weight="700" fill="#6c3483">Webhook: la API al revés</text>
+  <rect x="48" y="400" width="132" height="30" rx="8" fill="#ffffff" stroke="#8e5ea2" stroke-width="1.8"/>
+  <text x="114" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1f1f">Tu aplicación</text>
+  <line x1="114" y1="430" x2="114" y2="580" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="312" y="400" width="132" height="30" rx="8" fill="#ffffff" stroke="#8e5ea2" stroke-width="1.8"/>
+  <text x="378" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1f1f">Otro servicio</text>
+  <line x1="378" y1="430" x2="378" y2="580" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="42" y="602" font-size="12.5" fill="#444">Dejas una URL; cuando pasa algo, el servidor la llama.</text>
+  <text x="42" y="620" font-size="12.5" fill="#444">Un pago confirmado, un push en GitHub, un envío...</text>
+  <line x1="118" y1="464" x2="376" y2="464" stroke="#6c3483" stroke-width="2.2" marker-end="url(#mp)"/>
+  <text x="246" y="458" text-anchor="middle" font-size="12"  fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">Avísame en mi-app.com/avisos</text>
+  <text x="246" y="508" text-anchor="middle" font-size="12" font-style="italic" fill="#777">... pasa el tiempo: se confirma un pago ...</text>
+  <line x1="374" y1="554" x2="116" y2="554" stroke="#6c3483" stroke-width="2.2" marker-end="url(#mp)"/>
+  <text x="246" y="548" text-anchor="middle" font-size="12" font-weight="700" fill="#6c3483" font-family="ui-monospace, Menlo, monospace">POST /avisos {"pago": "ok"}</text>
+  <text x="246" y="572" text-anchor="middle" font-size="11.5" fill="#6c3483" font-weight="700">esta vez, quien empieza es el servidor</text>
+  <rect x="492" y="358" width="444" height="272" rx="14" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="510" y="386" font-size="16" font-weight="700" fill="#2f80c8">WebSocket: conexión abierta</text>
+  <rect x="516" y="400" width="132" height="30" rx="8" fill="#ffffff" stroke="#2f80c8" stroke-width="1.8"/>
+  <text x="582" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1f1f">Cliente</text>
+  <line x1="582" y1="430" x2="582" y2="580" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="780" y="400" width="132" height="30" rx="8" fill="#ffffff" stroke="#2f80c8" stroke-width="1.8"/>
+  <text x="846" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#1f1f1f">Servidor</text>
+  <line x1="846" y1="430" x2="846" y2="580" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="510" y="602" font-size="12.5" fill="#444">La conexión se queda abierta y los dos hablan cuando</text>
+  <text x="510" y="620" font-size="12.5" fill="#444">quieren: chats, cotizaciones en directo, juegos en línea.</text>
+  <rect x="582" y="440" width="264" height="134" fill="#dceefd" opacity="0.7"/>
+  <text x="714" y="456" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2f80c8">conexión abierta</text>
+  <line x1="586" y1="484" x2="844" y2="484" stroke="#2f80c8" stroke-width="2.2" marker-end="url(#mb)"/>
+  <text x="714" y="478" text-anchor="middle" font-size="12"  fill="#1f1f1f">entro en la sala</text>
+  <line x1="842" y1="512" x2="584" y2="512" stroke="#2f80c8" stroke-width="2.2" marker-end="url(#mb)"/>
+  <text x="714" y="506" text-anchor="middle" font-size="12"  fill="#1f1f1f">Ana: hola</text>
+  <line x1="842" y1="538" x2="584" y2="538" stroke="#2f80c8" stroke-width="2.2" marker-end="url(#mb)"/>
+  <text x="714" y="532" text-anchor="middle" font-size="12"  fill="#1f1f1f">Luis: ¿quién juega?</text>
+  <line x1="586" y1="564" x2="844" y2="564" stroke="#2f80c8" stroke-width="2.2" marker-end="url(#mb)"/>
+  <text x="714" y="558" text-anchor="middle" font-size="12"  fill="#1f1f1f">¡Yo!</text>
+  <rect x="24" y="644" width="912" height="54" rx="12" fill="#fff3e4" stroke="#db7810" stroke-width="1.5"/>
+  <text x="42" y="666" font-size="13" fill="#1f1f1f"><tspan font-weight="700" fill="#a65a08">Streaming (server-sent events):</tspan> una sola petición, pero la respuesta llega por trozos, según se genera.</text>
+  <text x="42" y="686" font-size="13" fill="#1f1f1f">Así escriben, palabra a palabra, los asistentes de inteligencia artificial.</text>
+</svg>

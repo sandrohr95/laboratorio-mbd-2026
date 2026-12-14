@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ma" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="mg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="mr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+    <marker id="mb" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2f80c8"/></marker>
+    <marker id="mk" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="470" rx="18" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" fill="#1f1f1f" font-weight="700">Paginación: 8 libros, de 3 en 3</text>
+  <rect x="30" y="54" width="430" height="38" rx="8" fill="#fff4e6" stroke="#db7810" stroke-width="1.5"/>
+  <text x="46" y="79" font-size="15" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">GET /libros?_page=1&amp;_limit=3</text>
+  <rect x="30" y="112" width="270" height="150" rx="12" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="46" y="138" font-size="15" fill="#5c7212" font-weight="700">Página 1</text>
+  <text x="284" y="138" font-size="11.5" fill="#666" text-anchor="end" font-family="ui-monospace, Menlo, monospace">?_page=1&amp;_limit=3</text>
+  <line x1="44" y1="150" x2="286" y2="150" stroke="#cccccc" stroke-width="1"/>
+  <text x="46" y="176" font-size="12.5" fill="#1f1f1f">1  Don Quijote de la Mancha</text>
+  <text x="46" y="202" font-size="12.5" fill="#1f1f1f">2  Novelas ejemplares</text>
+  <text x="46" y="228" font-size="12.5" fill="#1f1f1f">3  Cien años de soledad</text>
+  <line x1="304" y1="187" x2="339" y2="187" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <rect x="345" y="112" width="270" height="150" rx="12" fill="#ffffff" stroke="#8aa61f" stroke-width="2"/>
+  <text x="361" y="138" font-size="15" fill="#5c7212" font-weight="700">Página 2</text>
+  <text x="599" y="138" font-size="11.5" fill="#666" text-anchor="end" font-family="ui-monospace, Menlo, monospace">?_page=2&amp;_limit=3</text>
+  <line x1="359" y1="150" x2="601" y2="150" stroke="#cccccc" stroke-width="1"/>
+  <text x="361" y="176" font-size="12.5" fill="#1f1f1f">4  El amor en los tiempos del cólera</text>
+  <text x="361" y="202" font-size="12.5" fill="#1f1f1f">5  La casa de Bernarda Alba</text>
+  <text x="361" y="228" font-size="12.5" fill="#1f1f1f">6  Romancero gitano</text>
+  <line x1="619" y1="187" x2="654" y2="187" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <rect x="660" y="112" width="270" height="150" rx="12" fill="#ffffff" stroke="#8aa61f" stroke-width="2"/>
+  <text x="676" y="138" font-size="15" fill="#5c7212" font-weight="700">Página 3</text>
+  <text x="914" y="138" font-size="11.5" fill="#666" text-anchor="end" font-family="ui-monospace, Menlo, monospace">?_page=3&amp;_limit=3</text>
+  <line x1="674" y1="150" x2="916" y2="150" stroke="#cccccc" stroke-width="1"/>
+  <text x="676" y="176" font-size="12.5" fill="#1f1f1f">7  Ficciones</text>
+  <text x="676" y="202" font-size="12.5" fill="#1f1f1f">8  Nada</text>
+  <text x="323" y="106" font-size="11" fill="#db7810" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">next</text>
+  <text x="638" y="106" font-size="11" fill="#db7810" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">next</text>
+  <rect x="30" y="286" width="900" height="116" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="48" y="312" font-size="14" fill="#2f80c8" font-weight="700">Cabeceras de la respuesta de la página 1</text>
+  <text x="48" y="340" font-size="13" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">X-Total-Count: 8</text>
+  <text x="48" y="364" font-size="12.5" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">Link: &lt;…?_page=1&amp;_limit=3&gt;; rel="first",</text>
+  <text x="92" y="384" font-size="12.5" fill="#1f1f1f" font-family="ui-monospace, Menlo, monospace">&lt;…?_page=2&amp;_limit=3&gt;; rel="next", &lt;…?_page=3&amp;_limit=3&gt;; rel="last"</text>
+  <text x="30" y="432" font-size="14" fill="#1f1f1f" font-weight="700">El servidor dice cuántos hay en total y dónde está la página siguiente.</text>
+  <text x="30" y="454" font-size="13" fill="#444">El cliente pide página a página hasta que la respuesta ya no trae un enlace "next".</text>
+</svg>

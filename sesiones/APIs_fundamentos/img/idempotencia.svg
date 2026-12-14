@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ma" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="mg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="mr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+    <marker id="mb" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2f80c8"/></marker>
+    <marker id="mk" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="500" rx="18" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" fill="#1f1f1f" font-weight="700">Repetir la misma petición tres veces</text>
+  <text x="36" y="74" font-size="13" fill="#444" font-weight="700">Petición</text>
+  <text x="306" y="74" font-size="13" fill="#444" font-weight="700">1.ª vez</text>
+  <text x="471" y="74" font-size="13" fill="#444" font-weight="700">2.ª vez</text>
+  <text x="636" y="74" font-size="13" fill="#444" font-weight="700">3.ª vez</text>
+  <text x="806" y="74" font-size="13" fill="#444" font-weight="700">Resultado</text>
+  <rect x="30" y="88" width="250" height="64" rx="10" fill="#f6fbea" stroke="#5c7212" stroke-width="2"/>
+  <text x="48" y="126" font-size="15" fill="#5c7212" font-weight="700" font-family="ui-monospace, Menlo, monospace">GET</text>
+  <text x="88.2" y="126" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros/1</text>
+  <rect x="300" y="88" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="375" y="114" font-size="15" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">200</text>
+  <text x="375" y="136" font-size="12.5" fill="#444" text-anchor="middle">8 libros</text>
+  <rect x="465" y="88" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="540" y="114" font-size="15" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">200</text>
+  <text x="540" y="136" font-size="12.5" fill="#444" text-anchor="middle">8 libros</text>
+  <rect x="630" y="88" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="705" y="114" font-size="15" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">200</text>
+  <text x="705" y="136" font-size="12.5" fill="#444" text-anchor="middle">8 libros</text>
+  <rect x="800" y="88" width="130" height="64" rx="10" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="865" y="114" font-size="13" fill="#1f1f1f" font-weight="700" text-anchor="middle">seguro: sí</text>
+  <text x="865" y="136" font-size="13" fill="#5c7212" font-weight="700" text-anchor="middle">idempotente: sí</text>
+  <rect x="30" y="166" width="250" height="64" rx="10" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="48" y="204" font-size="15" fill="#2f80c8" font-weight="700" font-family="ui-monospace, Menlo, monospace">PUT</text>
+  <text x="88.2" y="204" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros/1 {…}</text>
+  <rect x="300" y="166" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="375" y="192" font-size="15" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">200</text>
+  <text x="375" y="214" font-size="12.5" fill="#444" text-anchor="middle">libro 1 cambiado</text>
+  <rect x="465" y="166" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="540" y="192" font-size="15" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">200</text>
+  <text x="540" y="214" font-size="12.5" fill="#444" text-anchor="middle">igual que antes</text>
+  <rect x="630" y="166" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="705" y="192" font-size="15" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">200</text>
+  <text x="705" y="214" font-size="12.5" fill="#444" text-anchor="middle">igual que antes</text>
+  <rect x="800" y="166" width="130" height="64" rx="10" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="865" y="192" font-size="13" fill="#1f1f1f" text-anchor="middle">seguro: no</text>
+  <text x="865" y="214" font-size="13" fill="#5c7212" font-weight="700" text-anchor="middle">idempotente: sí</text>
+  <rect x="30" y="244" width="250" height="64" rx="10" fill="#fdeeee" stroke="#c0392b" stroke-width="2"/>
+  <text x="48" y="282" font-size="15" fill="#c0392b" font-weight="700" font-family="ui-monospace, Menlo, monospace">DELETE</text>
+  <text x="116.4" y="282" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros/1</text>
+  <rect x="300" y="244" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="375" y="270" font-size="15" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">200</text>
+  <text x="375" y="292" font-size="12.5" fill="#444" text-anchor="middle">7 libros</text>
+  <rect x="465" y="244" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="540" y="270" font-size="15" fill="#c0392b" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">404</text>
+  <text x="540" y="292" font-size="12.5" fill="#444" text-anchor="middle">7 libros</text>
+  <rect x="630" y="244" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="705" y="270" font-size="15" fill="#c0392b" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">404</text>
+  <text x="705" y="292" font-size="12.5" fill="#444" text-anchor="middle">7 libros</text>
+  <rect x="800" y="244" width="130" height="64" rx="10" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="865" y="270" font-size="13" fill="#1f1f1f" text-anchor="middle">seguro: no</text>
+  <text x="865" y="292" font-size="13" fill="#5c7212" font-weight="700" text-anchor="middle">idempotente: sí</text>
+  <rect x="30" y="322" width="250" height="64" rx="10" fill="#fff4e6" stroke="#db7810" stroke-width="2"/>
+  <text x="48" y="360" font-size="15" fill="#db7810" font-weight="700" font-family="ui-monospace, Menlo, monospace">POST</text>
+  <text x="97.6" y="360" font-size="14" fill="#1f1f1f" font-weight="700" font-family="ui-monospace, Menlo, monospace">/libros {…}</text>
+  <rect x="300" y="322" width="150" height="64" rx="10" fill="#ffffff" stroke="#cccccc" stroke-width="1.5"/>
+  <text x="375" y="348" font-size="15" fill="#5c7212" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">201</text>
+  <text x="375" y="370" font-size="12.5" fill="#444" text-anchor="middle">9 libros</text>
+  <rect x="465" y="322" width="150" height="64" rx="10" fill="#fdeeee" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="540" y="348" font-size="15" fill="#c0392b" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">201</text>
+  <text x="540" y="370" font-size="12.5" fill="#c0392b" text-anchor="middle">10 libros</text>
+  <rect x="630" y="322" width="150" height="64" rx="10" fill="#fdeeee" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="705" y="348" font-size="15" fill="#c0392b" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">201</text>
+  <text x="705" y="370" font-size="12.5" fill="#c0392b" text-anchor="middle">11 libros</text>
+  <rect x="800" y="322" width="130" height="64" rx="10" fill="#fdeeee" stroke="#c0392b" stroke-width="2"/>
+  <text x="865" y="348" font-size="13" fill="#1f1f1f" text-anchor="middle">seguro: no</text>
+  <text x="865" y="370" font-size="13" fill="#c0392b" font-weight="700" text-anchor="middle">idempotente: NO</text>
+  <rect x="30" y="406" width="900" height="82" rx="10" fill="#fffaf2" stroke="#db7810" stroke-width="1.5"/>
+  <text x="48" y="432" font-size="14" fill="#1f1f1f" font-weight="700">Seguro: no cambia nada en el servidor.</text>
+  <text x="48" y="454" font-size="13.5" fill="#444">Idempotente: repetirla deja el servidor igual que hacerla una sola vez (aunque la respuesta cambie,</text>
+  <text x="48" y="474" font-size="13.5" fill="#444">como el 404 del DELETE). Un GET, un PUT o un DELETE se pueden reintentar sin miedo; un POST, no.</text>
+</svg>

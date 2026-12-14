@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ma" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#db7810"/></marker>
+    <marker id="mg" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5c7212"/></marker>
+    <marker id="mr" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c0392b"/></marker>
+    <marker id="mb" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#2f80c8"/></marker>
+    <marker id="mk" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#555"/></marker>
+  </defs>
+  <rect width="960" height="400" rx="18" fill="#ffffff"/>
+  <text x="30" y="38" font-size="18" fill="#1f1f1f" font-weight="700">Cliente y servidor</text>
+  <rect x="40" y="70" width="230" height="70" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="155" y="100" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">Navegador</text>
+  <text x="155" y="122" font-size="12" fill="#444" text-anchor="middle">Chrome, Firefox...</text>
+  <line x1="276" y1="92" x2="640" y2="92" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <line x1="642" y1="120" x2="278" y2="120" stroke="#5c7212" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#mg)"/>
+  <rect x="40" y="166" width="230" height="70" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="155" y="196" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">curl</text>
+  <text x="155" y="218" font-size="12" fill="#444" text-anchor="middle">en la terminal</text>
+  <line x1="276" y1="188" x2="640" y2="188" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <line x1="642" y1="216" x2="278" y2="216" stroke="#5c7212" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#mg)"/>
+  <rect x="40" y="262" width="230" height="70" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="155" y="292" font-size="16" fill="#1f1f1f" font-weight="700" text-anchor="middle">Un programa</text>
+  <text x="155" y="314" font-size="12" fill="#444" text-anchor="middle">en Python, por ejemplo</text>
+  <line x1="276" y1="284" x2="640" y2="284" stroke="#db7810" stroke-width="2.5" marker-end="url(#ma)"/>
+  <line x1="642" y1="312" x2="278" y2="312" stroke="#5c7212" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#mg)"/>
+  <text x="458" y="84" font-size="13" fill="#db7810" font-weight="700" text-anchor="middle">petición</text>
+  <text x="458" y="140" font-size="13" fill="#5c7212" font-weight="700" text-anchor="middle">respuesta</text>
+  <rect x="650" y="70" width="270" height="262" rx="16" fill="#f6fbea" stroke="#8aa61f" stroke-width="3"/>
+  <text x="785" y="112" font-size="20" fill="#5c7212" font-weight="700" text-anchor="middle">Servidor</text>
+  <text x="785" y="142" font-size="13" fill="#444" text-anchor="middle">un programa que espera</text>
+  <text x="785" y="160" font-size="13" fill="#444" text-anchor="middle">peticiones en un puerto</text>
+  <rect x="690" y="184" width="190" height="44" rx="10" fill="#ffffff" stroke="#8aa61f" stroke-width="1.5"/>
+  <text x="785" y="212" font-size="15" fill="#1f1f1f" font-weight="700" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">localhost:3000</text>
+  <text x="785" y="262" font-size="13" fill="#444" text-anchor="middle">responde a cada</text>
+  <text x="785" y="280" font-size="13" fill="#444" text-anchor="middle">petición, una a una</text>
+  <text x="40" y="372" font-size="14" fill="#1f1f1f" font-weight="700">El cliente siempre empieza la conversación; el servidor espera y responde. Muchos clientes, un servidor.</text>
+</svg>

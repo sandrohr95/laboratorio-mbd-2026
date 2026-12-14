@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect width="960" height="610" rx="18" fill="#ffffff"/>
+
+  <text x="480" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#1f1f1f">Cuatro estilos de API: el mismo libro, pedido de cuatro formas</text>
+  <g font-size="13" font-weight="700" fill="#555">
+    <text x="36" y="62">Estilo</text>
+    <text x="216" y="62">Así es una petición</text>
+    <text x="672" y="62">Dónde se usa</text>
+  </g>
+
+  <!-- REST -->
+  <rect x="24" y="76" width="168" height="114" rx="12" fill="#f6fbea" stroke="#8aa61f" stroke-width="2"/>
+  <text x="40" y="110" font-size="21" font-weight="700" fill="#5c7212">REST</text>
+  <text x="40" y="134" font-size="12.5" fill="#444">una ruta por recurso,</text>
+  <text x="40" y="151" font-size="12.5" fill="#444">JSON sobre HTTP</text>
+  <rect x="204" y="76" width="444" height="114" rx="10" fill="#fbfbfb" stroke="#ccc" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#1f1f1f">
+    <text x="220" y="106" font-weight="700">GET /libros/8</text>
+    <text x="220" y="132" fill="#5c7212">→ 200 OK</text>
+    <text x="220" y="156">{"id": 8, "titulo": "Nada", "anio": 1945}</text>
+  </g>
+  <rect x="660" y="76" width="276" height="114" rx="10" fill="#ffffff" stroke="#8aa61f" stroke-width="1.5"/>
+  <g font-size="12.5" fill="#444">
+    <text x="676" y="104" font-weight="700" fill="#1f1f1f">Casi todas las API web.</text>
+    <text x="676" y="126">Cada cosa (un libro, un autor) tiene</text>
+    <text x="676" y="144">su ruta, y se usa con los métodos</text>
+    <text x="676" y="162">de HTTP: GET, POST, PUT, DELETE...</text>
+  </g>
+
+  <!-- SOAP -->
+  <rect x="24" y="202" width="168" height="114" rx="12" fill="#f5f5f5" stroke="#999" stroke-width="2"/>
+  <text x="40" y="236" font-size="21" font-weight="700" fill="#555">SOAP</text>
+  <text x="40" y="260" font-size="12.5" fill="#444">mensajes en XML,</text>
+  <text x="40" y="277" font-size="12.5" fill="#444">con reglas estrictas</text>
+  <rect x="204" y="202" width="444" height="114" rx="10" fill="#fbfbfb" stroke="#ccc" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#1f1f1f">
+    <text x="220" y="224" font-weight="700">POST /ServicioLibros</text>
+    <text x="220" y="241">&lt;soap:Envelope&gt;</text>
+    <text x="234" y="256" fill="#555">&lt;soap:Body&gt;</text>
+    <text x="248" y="271">&lt;ObtenerLibro&gt;&lt;id&gt;8&lt;/id&gt;&lt;/ObtenerLibro&gt;</text>
+    <text x="234" y="286" fill="#555">&lt;/soap:Body&gt;</text>
+    <text x="220" y="301">&lt;/soap:Envelope&gt;</text>
+  </g>
+  <text x="636" y="301" text-anchor="end" font-size="11.5" fill="#555">→ otro sobre XML</text>
+  <rect x="660" y="202" width="276" height="114" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+  <g font-size="12.5" fill="#444">
+    <text x="676" y="230" font-weight="700" fill="#1f1f1f">Banca, administración pública</text>
+    <text x="676" y="248" font-weight="700" fill="#1f1f1f">y sistemas con años.</text>
+    <text x="676" y="270">Muy formal: un contrato (WSDL)</text>
+    <text x="676" y="288">describe cada operación y cada</text>
+    <text x="676" y="306">dato. Más pesado que REST.</text>
+  </g>
+
+  <!-- GraphQL -->
+  <rect x="24" y="328" width="168" height="114" rx="12" fill="#f6effa" stroke="#8e5ea2" stroke-width="2"/>
+  <text x="40" y="362" font-size="21" font-weight="700" fill="#6c3483">GraphQL</text>
+  <text x="40" y="386" font-size="12.5" fill="#444">una sola ruta;</text>
+  <text x="40" y="403" font-size="12.5" fill="#444">tú eliges los campos</text>
+  <rect x="204" y="328" width="444" height="114" rx="10" fill="#fbfbfb" stroke="#ccc" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#1f1f1f">
+    <text x="220" y="358" font-weight="700">POST /graphql</text>
+    <text x="220" y="381">{ libro(id: 8) { titulo } }</text>
+    <text x="220" y="408" fill="#6c3483">→ {"data": {"libro": {"titulo": "Nada"}}}</text>
+  </g>
+  <text x="220" y="430" font-size="11.5" fill="#555">Solo llega el título: el campo que has pedido.</text>
+  <rect x="660" y="328" width="276" height="114" rx="10" fill="#ffffff" stroke="#8e5ea2" stroke-width="1.5"/>
+  <g font-size="12.5" fill="#444">
+    <text x="676" y="356" font-weight="700" fill="#1f1f1f">Aplicaciones con muchas pantallas</text>
+    <text x="676" y="374" font-weight="700" fill="#1f1f1f">que necesitan datos distintos.</text>
+    <text x="676" y="396">Una petición trae justo lo que</text>
+    <text x="676" y="414">hace falta. La ofrecen GitHub</text>
+    <text x="676" y="432">y Shopify, entre otras.</text>
+  </g>
+
+  <!-- gRPC -->
+  <rect x="24" y="454" width="168" height="114" rx="12" fill="#f3f8fd" stroke="#2f80c8" stroke-width="2"/>
+  <text x="40" y="488" font-size="21" font-weight="700" fill="#2f80c8">gRPC</text>
+  <text x="40" y="512" font-size="12.5" fill="#444">llamar a una función</text>
+  <text x="40" y="529" font-size="12.5" fill="#444">de otro programa</text>
+  <rect x="204" y="454" width="444" height="114" rx="10" fill="#fbfbfb" stroke="#ccc" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#1f1f1f">
+    <text x="220" y="484" font-weight="700">ObtenerLibro(id=8)</text>
+    <text x="220" y="508" fill="#2f80c8">→ Libro(titulo="Nada", anio=1945)</text>
+  </g>
+  <text x="220" y="534" font-size="11.5" fill="#555">Por debajo viaja en binario (Protocol Buffers) sobre HTTP/2:</text>
+  <text x="220" y="551" font-size="11.5" fill="#555">rápido y compacto, pero una persona no lo puede leer.</text>
+  <rect x="660" y="454" width="276" height="114" rx="10" fill="#ffffff" stroke="#2f80c8" stroke-width="1.5"/>
+  <g font-size="12.5" fill="#444">
+    <text x="676" y="482" font-weight="700" fill="#1f1f1f">Entre servicios internos</text>
+    <text x="676" y="500" font-weight="700" fill="#1f1f1f">(microservicios).</text>
+    <text x="676" y="522">Cuando hay muchísimas llamadas</text>
+    <text x="676" y="540">por segundo y la velocidad</text>
+    <text x="676" y="558">importa más que la comodidad.</text>
+  </g>
+
+  <text x="480" y="594" text-anchor="middle" font-size="12.5" fill="#555">Los cuatro viajan por la red, casi siempre sobre HTTP. Cambia la forma de los mensajes y de las peticiones.</text>
+</svg>

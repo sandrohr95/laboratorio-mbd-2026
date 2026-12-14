@@ -1,0 +1,43 @@
+# El laboratorio de APIs: servicios ya hechos para practicar, sin escribir código.
+services:
+  # Una API para ver qué llega al servidor: te devuelve tu propia petición
+  httpbin:
+    image: mccutchen/go-httpbin:2.26.0
+    ports:
+      - "8090:8080"                     # http://localhost:8090
+
+  # Una API REST completa construida a partir de un archivo JSON (json-server)
+  biblioteca:
+    build: ./biblioteca
+    ports:
+      - "3000:3000"                     # http://localhost:3000
+    volumes:
+      - ./biblioteca/datos:/datos       # el db.json: lo ves cambiar en tu ordenador
+
+  # Opcional (capítulo 3.8): una base de datos PostgreSQL y PostgREST, que la expone como API.
+  # Se arranca con: docker compose --profile bd up -d
+  db:
+    image: postgres:17-alpine
+    profiles: [bd]
+    environment:
+      POSTGRES_PASSWORD: laboratorio    # solo para este laboratorio local
+      POSTGRES_DB: biblioteca
+    volumes:
+      - ./bd:/docker-entrypoint-initdb.d:ro    # crea la tabla libros la primera vez
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d biblioteca"]
+      interval: 3s
+      retries: 20
+
+  postgrest:
+    image: postgrest/postgrest:v16.8
+    profiles: [bd]
+    environment:
+      PGRST_DB_URI: postgres://autenticador:laboratorio@db:5432/biblioteca
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_ANON_ROLE: lector
+    ports:
+      - "3001:3000"                     # http://localhost:3001
+    depends_on:
+      db:
+        condition: service_healthy
